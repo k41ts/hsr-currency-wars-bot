@@ -1,0 +1,35 @@
+{
+  "goals": {
+    "Taman Monster": 7
+  },
+  "difficulty": 4,
+  "level_goal": {
+    "1": 7,
+    "2": 8,
+    "3": 9
+  },
+  "save_tiers": [
+    0
+  ],
+  "level_up_rush": 12,
+  "spend_all_from": [
+    3,
+    3
+  ],
+  "max_refresh": {
+    "1": 0,
+    "2": 10,
+    "3": 20
+  },
+  "max_copies": 9,
+  "search_from_level": 8,
+  "core": 3,
+  "only_comp_from": [
+    9,
+    9
+  ],
+  "fill_first_until": [
+    9,
+    9
+  ]
+}

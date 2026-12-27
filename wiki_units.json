@@ -1,0 +1,2563 @@
+[
+  {
+    "h": "Aeon ★ Aha (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4, 5, 7"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Participant ID": [
+        "0"
+      ],
+      "Bond": [
+        "; Elation; ; Master of Phantasia"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "8",
+        "8",
+        "8"
+      ],
+      "Name": [
+        "Master of Phantasia",
+        "Master of Phantasia",
+        "Master of Phantasia"
+      ],
+      "Type": [
+        "Talent, Elation Skill",
+        "Talent, Elation Skill",
+        "Talent, Elation Skill"
+      ],
+      "Description": [
+        "Accumulate \"Phantasmoon Power\" to become an Aeon! The \"Faces of Elation\" possessed by Aeon ★ Aha will also ascend the off-field Elation allies. As the cost increases, THEIR Elation Skill can deal more DMG and THEIR Skill can provide more buffs.",
+        "Accumulate \"Phantasmoon Power\" to become an Aeon! The \"Faces of Elation\" possessed by Aeon ★ Aha will also ascend the off-field Elation allies. As the cost increases, THEIR Elation Skill can deal more DMG and THEIR Skill can provide more buffs.",
+        "Accumulate \"Phantasmoon Power\" to become an Aeon! The \"Faces of Elation\" possessed by Aeon ★ Aha will also ascend the off-field Elation allies. As the cost increases, THEIR Elation Skill can deal more DMG and THEIR Skill can provide more buffs."
+      ]
+    },
+    "equip": "",
+    "abilities": "4-Cost[] Ability Type Effect Faces of Elation ★ We've Got It All Talent (New) The \"Faces of Elation\" held by Aeon ★ Aha will also trigger \"Elation\" Path Ascension\"Elation\" Path AscensionWhile Aeon ★ Aha holds the \"Faces of Elation\" state, \"Punchline\" and \"Certified Banger\" get enhanced to \"Bliss\" and \"Party Trick\" respectively, and ally characters on the Path of Elation will activate their \"Innate Trace\" effects. for off-field allies.While Aeon ★ Aha uses THEIR Elation Skill, THEY can gain 100% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.'s On/Off-Field Strength Increase, DMG Amplification, Lucky Strike Rate, Lucky Strike DMG, Break Efficiency, and Break Effect. Yes Aha At Full Moon Elation Skill (Change) Always gets used at the end of Aha Instant regardless of Participant ID. Deals 80% Quantum Elation DMGElation DMGThe more Punchline taken into account, and the higher the Elation and Character Level, the greater the Elation DMG dealt.Elation DMG is not affected by DMG Boost effects. to all enemies, and deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. based on 30% of the total non-True DMG dealt by ally targets during this Aha Instant, distributed evenly among all enemies. A Real Emanator! Talent (New) For targets with the \"Emanator of Elation\" state, their Elation additionally increases by 30% and CRIT DMG additionally increases by 45%. 5-Cost[] Ability Type Effect Faces of Elation ★ We've Got It All Talent (New) The \"Faces of Elation\" held by Aeon ★ Aha will also trigger \"Elation\" Path Ascension\"Elation\" Path AscensionWhile Aeon ★ Aha holds the \"Faces of Elation\" state, \"Punchline\" and \"Certified Banger\" get enhanced to \"Bliss\" and \"Party Trick\" respectively, and ally characters on the Path of Elation will activate their \"Innate Trace\" effects. for off-field allies.While Aeon ★ Aha uses THEIR Elation Skill, THEY can gain 100% of AhaAhaWhen taking action, triggers an Aha Instant and causes un"
+  },
+  {
+    "h": "Pearl (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Heal, Support"
+      ],
+      "Participant ID": [
+        "104"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Astropolis Merchant Guild; ; Defender"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "180"
+      ],
+      "Name": [
+        "Blezzed Brushwork"
+      ],
+      "Type": [
+        "Basic ATK, Ultimate, Elation Skill, Innate Trace"
+      ],
+      "Description": [
+        "Can use \"Certified Banger\" to offset DMG. When taking action, uses Enhanced Basic ATK to attack enemies and heal on-field allies. When Energy is full, uses Ultimate to gain \"Certified Banger\" and advance the target's action."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Brushstroke: Imagenate the Starry Night Basic ATK (Change) Use during action. Pearl acts at 160%/200%/240%/280% SPD.Gains 15 points of \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently.,\" deals Ice DMG equal to 100%/125%/180%/280% of Pearl's DEF to all enemies, restores HP for all on-field ally targets equal to 12.0%/18.0%/24.0%/30.0% of Pearl's DEF plus 240/360/480/600, additionally restores HP for on-field allies with the lowest current HP percentage equal to 12.0%/18.0%/24.0%/30.0% of Pearl's DEF plus 240/360/480/600, and dispels 1 debuff(s)DebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise. from all on-field ally targets. When in possession of \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently.\", additionally deals 20%/25%/36%/56% Ice Elation DMGElation DMGThe more Punchline taken into account, and the higher the Elation and Character Level, the greater the Elation DMG dealt.Elation DMG is not affected by DMG Boost effects. to the attacked enemy targets. Appraise Soul's Ground Ultimate (Change) Use at max Energy. After using Enhanced Basic ATK, gains 30 Energy.Gains 30 point(s) of \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline poin"
+  },
+  {
+    "h": "Clara (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; Counter; ; Ingenious Artificer"
+      ],
+      "Base DMG Amplification": [
+        "225%"
+      ],
+      "Eidolon DMG Amplification": [
+        "10%"
+      ],
+      "Energy": [
+        "110",
+        "110"
+      ],
+      "Name": [
+        "Master Modder",
+        "Master Modder"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "You can enhance and modify Svarog in various ways. Each modification increases this unit's DMG. Assemble your very own Svarog!",
+        "When taking action, fires missiles to attack all enemies. At full Energy, uses Ultimate. Counters after an on-field ally is attacked. You can enhance Svarog with various modifications and increase this unit's DMG. Assemble your very own Svarog!"
+      ],
+      "Charge": [
+        "2"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Missile Salvo Skill (Change) Fires 4 missiles. Each missile deals Physical DMG equal to 80%/100%/800% of Clara's ATK to all enemies, and additionally deals Physical DMG equal to 80%/100%/800% of Clara's ATK to enemies marked by Svarog with a \"Mark of Counter.\"All Marks of Counter will be removed after this Skill is used. Super Assembly Talent (New) When entering combat, summons Super Svarog. Each time Clara modifies Svarog, this unit's DMG Amplification increases by 6%. Off Field[] Ability Type Effect Svarog Watches Over You Skill (Change) Use during action. Clara acts at 160%/200%/240% SPD.Fires 4 missiles. Each missile deals Physical DMG equal to 160%/200%/1,600% of Clara's ATK to all enemies, and additionally deals Physical DMG equal to 160%/200%/1,600% of Clara's ATK to enemy targets marked with \"Mark of Counter\" by Svarog.All \"Marks of Counter\" are removed after Skill is used. Promise, Not Command Ultimate (Change) Use at max Energy. After using Skill, gains 30 Energy.Clara gains 4 enhanced Counter Charge, up to a maximum of 4 points. After any on-field ally target is attacked, Svarog immediately uses CounterCounterAn effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.Counter is also considered a Follow-Up ATK., and inflicts \"Mark of Counter\" on enemy targets, dealing Physical DMG equal to 600%/750%/6,000% of Clara's ATK to the enemy target and DMG equal to 50% of the DMG dealt to the primary target to adjacent targets. Counter Suppression Talent (New) Increases DMG dealt by Svarog's CounterCounterAn effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.Counter is also considered a Follow-Up ATK. by 300%/375%/3,000%. Super Assembly Talent (New) When entering combat, summons Super Svarog. Each time Clara modifies Svarog, this unit's DMG Amplification increases by 6%. Unique Bond[] Ingenious ArtificerBond Members ClaraBond EffectFor every 2 new Node(s) entered, Clara can perform an enhanced modification on Svarog, providing a variety of powerful effects.Clara is handy and immediately performs the first enhanced modification upon entering the field. The first 3 modification(s) can be triggered by just entering 1 new Node.Clara provides Svarog with multiple modification modules. Having modification modules of any color increases the chance for modifications of the same color to appear. For every 1 modificati"
+  },
+  {
+    "h": "Kafka (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Stellaron Hunters; ; DoT"
+      ],
+      "Base DMG Amplification": [
+        "400%"
+      ],
+      "Eidolon DMG Amplification": [
+        "10%"
+      ],
+      "Energy": [
+        "120"
+      ],
+      "Name": [
+        "Spirit Whisper Binding"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "The Follow-Up ATK attacks all enemies and triggers DoT. After entering combat, puts an enemy target under Mind Control, causing them to attack other enemies."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Dominance Talent (New) When entering combat, Kafka Mind Controls 1 enemy target, lasting for 2 turn(s). If the enemy target can be Mind Controlled, this inflicts \"Mind Control: Mutual Interference\" on them and causes them to immediately take action. Their action is replaced by an attack on the enemy target with the highest current HP, dealing Lightning DoT equal to 800%/1,000%/8,000% of Kafka's ATK and causing all DoT debuff statesTranscription missing on the attacked target to immediately produce DMG equal to 400%/500%/1,000% of their original DMG.If the target cannot be controlled or cannot attack, this inflicts \"Mind Control: Self-Interference\" on them. At the start of their turn, they take Lightning DoT equal to 800%/1,000%/8,000% of Kafka's ATK, and all DoT debuff statesTranscription missing on this unit immediately produce DMG equal to 400%/500%/1,000% of their original DMG.Kafka will prioritize Mind Controlling targets that can be inflicted with \"Mind Control: Mutual Interference,\" and will Mind Control 1 enemy target again when there are no Mind Controlled targets on the field. Gentle but Cruel Talent (Change) After Kafka's teammate uses an attack on an enemy target, Kafka immediately launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. and deals Lightning DMG equal to 300%/375%/3,000% of Kafka's ATK to the all enemies, with a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to inflict Shock (equivalent to that applied by her Ultimate) on the attacked enemy target for 2 turn(s). This effect can trigger up to 2 time(s), 1 of which can be regained at the end of Kafka's turn. "
+  },
+  {
+    "h": "Xueyi (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; Break"
+      ],
+      "Base DMG Amplification": [
+        "125%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "120"
+      ],
+      "Name": [
+        "Piercing Shackles"
+      ],
+      "Type": [
+        "Ultimate, Talent"
+      ],
+      "Description": [
+        "Ultimate locks down countdowns and active enemy actions. Ally squad attacks can also Charge Xueyi’s Follow-Up ATK even when they do not reduce Toughness and provide additional Charge when successfully reducing it. The Follow-Up ATK deals more instances of DMG."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Divine Castigation Ultimate (Change) Deals Quantum DMG equal to 250%/312%/2,500% of Xueyi’s ATK to one designated enemy. This attack ignores Weakness Types and reduces the enemy’s Toughness. When Breaking Weakness, triggers the Quantum Weakness Break effect. At the same time, generates a \"Shackled Coffin,\" locking the countdown to the end of combat and all enemy targets, preventing them from actively attacking allies. This lasts for 25/25/999 action value, takes effect on up to 2/3/1 time(s) per combat, and does not take effect repeatedly when a \"Shackles Coffin\" already exists. In this attack, the more Toughness reduces, the higher the DMG dealt, up to a max increase of 60.0%/90.0%/120.0%. Karmic Perpetuation Talent (Change) When Xueyi reduces enemy Toughness with attacks, she gains \"Karma\" stacks. The more Toughness is reduced, the more stacks of \"Karma\" are gained, up to 8 stacks. After Xueyi’s teammates use an attack, Xueyi gains 1 stack(s) of \"Karma.\" If this attack reduces enemy toughness, additionally gains 1 stacks of \"Karma.\" When \"Karma\" reaches the max number of stacks, consumes all current \"Karma\" stacks and immediately launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against an enemy target, dealing 6 instances of DMG, with each instance dealing Quantum DMG equal to 120%/150%/1,200% of Xueyi’s ATK to one random enemy. Finally, deals Quantum DMg equal to 100%/125%/1,000% of Xueyi’s ATK to all enemies. This instance of Follow-Up ATK will not add \"Karma\" stacks. Xueyi’s Break Effect increases by 100%/200%/500%. Xueyi can reduce Toughness even without the corresponding Weakness Type when using abilities aside from her Ultimate. This effect is equal to 50% of the original Toughness Reduction, and cannot be stacked with other Toughness Reduction effects that ignore Weakness Type. Judge's Scale Talent (New) Xueyi gains different bonuses based on the number of \"Xianzhou\" and \"Break\" characters in the squad. When there are more \"Break\" characters, the Toughness reduced by the Follow-Up ATK from Xueyi’s Talent increases by 50%. Otherwise, the DMG multiplier of this attack increases by 50%. "
+  },
+  {
+    "h": "Dan Heng • Imbibitor Lunae (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS (Imbibitor Lunae), Shield (Permansor Terrae)"
+      ],
+      "Bond": [
+        "; Trailblaze Silver Rail; ; High-Cloud Quintet; ; Twin Dragons' Call"
+      ],
+      "Base DMG Amplification": [
+        "125% (Imbibitor Lunae); 50% (Permansor Terrae)"
+      ],
+      "Eidolon DMG Amplification": [
+        "10% (Imbibitor Lunae); 0% (Permansor Terrae)"
+      ],
+      "Energy": [
+        "140"
+      ],
+      "Name": [
+        "Myriad Forms of the Dragon",
+        "This Vessel Is I"
+      ],
+      "Type": [
+        "Talent, Basic ATK",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "Can join 1 Bond from \"Summon,\" \"Combo,\" \"Heal,\" or \"Counter,\" and gain a unique Character Empowerment. Skill can consume Skill Points without limit for enhancement.",
+        "Provides Dan Heng • Imbibitor Lunae with the effects of equipment worn by this unit. Grants a teammate \"Souldragon,\" increasing their ATK and providing Shield for all on-field allies. When \"Souldragon\" takes action, provides Shield and attacks all enemies."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "Dan Heng • Imbibitor Lunae[] Ability Type Effect Chorus of Hundred Forms Talent (New) Select 1 Bond from \"Summon,\" \"Combo,\" \"Healing,\" or \"Counter\" to join, and gain a unique Character Empowerment:\"Summon\": \"Twin Dragons' Call\" gains a 100%/200%/500% DMG Boost, and the Shield provided increases by 25%/35%/50%.\"Combo\": Every time a Skill Point is consumed, there is a 100% chance to gain 4%/4%/10% \"Combo Rate.\"\"Healing\": \"Dan Heng • Permansor Terrae\" gains a 50%/80%/200% SPD Amplification, and \"Souldragon\" and Skill provide an additional 1,600/2,400/6,000 Shield.\"Counter\": After \"Dan Heng • Imbibitor Lunae\" is attacked for a total of 5 times, uses a 7-hit attack that deals Imaginary DMG equal to 640%/800%/6,400% of Dan Heng • Imbibitor Lunae's ATK to the attacker. Starting from the 4th hit, simultaneously deals Imaginary DMG equal to 240%/300%/2,400% of Dan Heng • Imbibitor Lunae's ATK to all other targets. Clad in Dragon Scales Talent (New) Max Skill Point increases by 5, and gains 5 Skill Point(s) at the start of a turn. (3-Star only) Dan Heng • Imbibitor Lunae can use additional Skill Points to enhance his Basic ATK, and when using more than 3 points, the Enhanced Basic ATK will deal DMG to all enemies. Each additional Skill Point consumed increases this attack's DMG multiplier to the primary target by 90%/112%/900%, and this attack's DMG multiplier to other targets by 45%/56%/450%.After using Ultimate, Dan Heng • Imbibitor Lunae gains 1 additional \"Squama Sacrosancta,\" gains 2/2/3/3/3/6 \"Squama Sacrosancta\" at the beginning of the turn/extra turn, and has a 6%/8%/12% chance to gain 1 \"Squama Sacrosancta\" after the ally squad takes action. The maximum stack of \"Squama Sacrosancta\" increases by 5. Fulgurant Leap Basic ATK (New) After consuming more than 3 Skill Points, unleashes 7 hits in this attack to deal massive Imaginary DMG equal to 250%/312%/2,500% of Dan Heng • Imbibitor Lunae's ATK to a designated enemy target. From the 4th hit onward, simultaneously deals Imaginary DMG equal to 90%/112%/900% of Dan Heng • Imbibitor Lunae's ATK to all other targets. Dan Heng • Permansor Terrae[] Ability Type Effect Terra Omnibus Skill (Change) Use during action. Dan Heng • Permansor Terrae acts at 160/200/240% SPD.This ability automatically selects targets to use. Designates one on-field ally character as the \"Bondmate,\" gaining increased ATK equal to 15%/20%/30% of Dan Heng • Permansor Terrae's ATK, and the ability provides all on-field allies with a Shield that "
+  },
+  {
+    "h": "Aglaea (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Beast Garden; ; Combo"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "350"
+      ],
+      "Name": [
+        "Golden Rose Upon the Blade"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "In the \"Supreme Stance\" state, actions taken by Aglaea and her teammates will accumulate \"Sword Edge\" for her to upgrade her blade, dealing more additional True DMG after a Joint ATK."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Sword Dance of the Golden Rose Talent (New) When entering combat, Aglaea gains 1 stack of \"Blade Dance in Bloom.\" While Aglaea is in the \"Supreme Stance\" state, she can gain \"Sword Edge\" from actions taken by herself and teammates. After this unit takes action, she gains 10%/10%/100%. After taking consecutive actions, she additionally gains 5%/5%/50%. When other teammates in the ally squad take action, Aglaea gains 5%/5%/50%.When \"Sword Edge\" reaches 100%, it is consumed, increasing the DMG dealt by Aglaea's next Joint ATK by 200%/300%/400% and gains 1 stack of \"Blade Dance in Bloom,\" up to 4 stacks. When Aglaea enters the \"Supreme Stance\" state, she gains 20%/30%/50% \"Sword Edge.\"For every 1 stack of \"Blade Dance in Bloom\" Aglaea has, after using a Joint ATK, Aglaea additionally deals 1 instance of True DMG equal to 12%/24%/100% of the original DMG plus \"Sword Edge\" × 12%/24%/100%.Aglaea has a 25%/30%/50% base \"Combo Rate.\" "
+  },
+  {
+    "h": "Jade (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Astropolis Merchant Guild; ; AoE ATK; ; Black Market Manager"
+      ],
+      "Base DMG Amplification": [
+        "75%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "140"
+      ],
+      "Name": [
+        "Currency Wars"
+      ],
+      "Type": [
+        "Basic ATK, Skill, Ultimate,"
+      ],
+      "Description": [
+        "Makes an on-field character the \"Debt Collector.\" After they attack, they accumulate Charge for Jade to launch an attack. Jade attacks enemies when she takes action. Using her Ultimate attacks all enemies and enhances her Follow-Up ATK."
+      ]
+    },
+    "equip": "Antimatter Legion",
+    "abilities": " Ability Type Effect Lash of Riches Basic ATK (Change) Use during action. Jade acts at 160%/200%/240% SPD.Deals Quantum DMG equal to 320%/400%/3,200% of Jade's ATK to one designated enemy, and Quantum DMG equal to 160%/200%/1,600% of Jade's ATK to its adjacent targets. Acquisition Surety Skill (Change) Use at the start of combat.This ability automatically selects a target. Designates one on-field ally to become the \"Debt Collector\" until the end of combat, and increases their SPD by 50/60/80 and CRIT DMG by 20%/30%/40%.After the \"Debt Collector\" attacks, deals 1 instance of Quantum Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. equal to 160%/200%/1,600% of Jade's ATK to each enemy target hit, and consumes 2% of the \"Debt Collector\"'s Max HP. If the current HP is insufficient, reduces HP to 1. Vow of the Deep Ultimate (Change) Use at max Energy. Follow-Up ATK regenerates 30 Energy. Basic ATK regenerates 20 Energy.Deals Quantum DMG equal to 800%/1,000%/8,000% of Jade's ATK to all enemies. At the same time, Jade enhances her Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., increasing the DMG multiplier of Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. by 600%/750%/6,000%. This enhancement can take effect 2 time(s). Fang of Flare Flaying Talent (Change) After Jade or the \"Debt Collector\" unit attacks, Jade gains 1 Charge for each enemy target hit. Upon reaching 8 points of Charge, consumes the 8 points to launch 1 instance of Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., dealing Quantum DMG equal to 600%/750%/6,000% of Jade's ATK to all enemy targets.When launching her Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., Jade immediately gains 1 stack(s) of \"Pawned Asset,\" with each stack increasing CRIT DMG by 3.0%/4.0%/10.0% and ATK by 5.0%/10.0%/20.0%, stacking up to 99 time(s). Unique Bond[] Black Market ManagerBond Members JadeBond EffectAs the manager of Currency Wars, Jade leverages her position to open a black market store for you to purchase various items.The black market store sells a signature item that can be purchased an unlimited num"
+  },
+  {
+    "h": "Phainon (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; The Grand Restaurant; ; Flame Reaver"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "12"
+      ],
+      "Name": [
+        "Flame Reaver",
+        "Flame Reaver"
+      ],
+      "Type": [
+        "Talent",
+        "Talent, Skill"
+      ],
+      "Description": [
+        "During the preparation phase, you can drag characters to Phainon to convert them into \"Torchflame,\" increasing Phainon's DMG Amplification and SPD Amplification. When entering combat, on-field allies are temporarily converted into \"Torchflame.\"",
+        "During the preparation phase, you can drag characters to Phainon to convert them into \"Torchflame,\" increasing the ally squad's DMG Amplification. Permanently transforms into Khaslana during battle and attacks enemies when taking action. Increases the ally squad's Lucky Strike Rate."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Cry Not for the Discarded Talent (New) When entering combat, temporarily converts on-field teammates into corresponding stacks of \"Torchflame\" based on their value. When a Chrysos Heir is converted, additionally gains 30%. After transforming into Khaslana, increases action SPD in the extra turn based on this unit's SPD Amplification. Off Field[] Ability Type Effect Cry Not for the Discarded Talent (New) When entering combat, transforms into Khaslana.The ally squad's Lucky Strike Rate increases by 20%/30%/40%/50%. Foundation: Stardeath Verdict Skill (Change) Use during action. Khaslana acts at 240%/300%/360%/420% SPD.Gains and consumes 4 point(s) of \"Scourge\"ScourgeKhaslana's exclusive charge with an upper limit of 7. Will be retained even before transforming.For every 1 point of \"Scourge\"ScourgeKhaslana's exclusive charge with an upper limit of 7. Will be retained even before transforming. consumed, deals 4 instance(s) of DMG, with each instance being Physical DMG equal to 140.0%/175.0%/252.0%/392.0% of Khaslana's ATK dealt to one random enemy. Finally, additionally deals Physical DMG equal to 1,400%/1,750%/2,520%/3,920% of Khaslana's ATK, which is evenly distributed across all enemies. Unique Bond[] Flame ReaverBond Members PhainonBond EffectYou can continuously drag a character to Phainon to absorb Coreflame and convert it into \"Torchflame,\" providing buffs to this unit or the squad. A Chrysos Heir can additionally convert 30%.When \"Flame Reaver\" appears in combat, they can steal max challenge progress. When the progress reaches its limit, activates \"Apocalypse\" and wins the battle.During each preparation phase, 1 character can be continuously dragged to Phainon to be converted into Coreflame, permanently granting \"Torchflame\" points based on their value. Converting a Chrysos Heir yields an additional 30%. \"Torchflame\": While on-field, every 1 point(s) of \"Torchflame\" grants this unit 2.0% DMG Amplification and 2.0% SPD Amplification. While off-field, every 1 point(s) of \"Torchflame\" grants the squad 3.0% DMG Amplification. \"Flame Reaver\": After transforming into Khaslana, summons a \"Flame Reaver\" with 200 SPD. When taking action, it attacks all enemies, dealing Physical DMG equal to 1,000% of Khaslana's ATK, and reduces the Challenge progress limit by 3%, up to a maximum of 18%. When the Challenge Progress reaches its limit, activates \"Apocalypse\" and wins the combat. For every 1 point(s) of \"Torchflame,\" the Flame Reaver'"
+  },
+  {
+    "h": "King Pom-Pom (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Trailblaze Silver Rail"
+      ],
+      "Energy": [
+        "120"
+      ],
+      "Name": [
+        "Pom!"
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "When taking action, attacks all enemies and increases the DMG they take. When Energy is full, uses Ultimate to attack enemies, and additionally deals True DMG based on the DMG dealt by the ally squad."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Zero-Blind-Spot Cleanse Skill (Change) Use during action. King Pom-Pom acts at 160%/200%/240% SPD.Deals Quantum DMG equal to 800%/1,000%/8,000% of King Pom-Pom's ATK to all enemy targets, and increases DMG taken by the enemies by 30%/40%/60%, lasting for 2 turn(s). Saturation Cleaning! Ultimate (Change) Use at max Energy. Skill regenerates 60 Energy.Deals Quantum DMG equal to 1,600%/2,000%/16,000% of King Pom-Pom's ATK to all enemy targets, and deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to the Talent's currently recorded value to all enemies. This True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. is distributed equally among all targets of the ability. Trailblaze Will Talent (Change) King Pom-Pom records 30%/40%/100% of the non-True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. dealt by the ally squad, with Overflow DMG unrecorded, and consumes all of the recorded value when using an Ultimate to additionally deal DMG. After using the Ultimate, the recorded value is reset to 0. Exclusive Component[] Equipment Tags Stats Effect Overload Energy Module ComponentTrue DMG Off-Field Strength 20% Can only be equipped by King Pom-Pom. The proportion of the DMG record used to deal True DMG increases by 20%, and regenerates 10 Energy after taking action.Upon entering a new Node, gain 10/20/100 \"Trailblaze Power\" based on the star rating of \"King Pom-Pom.\" Evolution Modification Module Component Off-Field Strength 20% Can only be equipped by King Pom-Pom. Before entering combat, temporarily changes the first equipped piece of advanced equipment into privileged equipment. "
+  },
+  {
+    "h": "Ashveil (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "5"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Follow-Up ATK; ; Galaxy Ranger"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "150"
+      ],
+      "Charge": [
+        "5"
+      ],
+      "Name": [
+        "Hush..."
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "Ultimate attacks all enemies. Ashveil's enhanced Follow-Up ATK deals more instances of DMG and attacks all enemies. You can appoint an on-field ally as a Galaxy Ranger, allowing them to enhance each other based on both their star ratings."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Flog: Smite Evil Skill (Change) Use during action. Ashveil acts at 160%/200%/240% SPD.Makes one designated enemy become the \"Bait\" and deals Lightning DMG equal to 300%/375%/3,000% of Ashveil's ATK to it. If the target is already the \"Bait,\" additionally deals Lightning DMG equal to 200%/250%/2,000% of Ashveil's ATK to it. When the \"Bait\" exists on the field, all enemies' DEF gets reduced by 30%/40%/50%.When there is no \"Bait\" on the field, Ashveil immediately makes the enemy target with the lowest HP on the field become the \"Bait.\" The \"Bait\" state only takes effect on the most recently applied target. Banquet: Insatiable Appetite Ultimate (Change) Use at max Energy. Skill regenerates 30 Energy. Follow-Up ATK regenerates 10 Energy.Deals Lightning DMG equal to 300%/375%/3,000% of Ashveil's ATK to all enemy targets. Then, immediately launches 1 instance of enhanced Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against them, and Ashveil gains 3 Charge.Whenever \"Gluttony\" reaches 4 stack(s) or more, consumes 4 stack(s) of \"Gluttony\" to additionally deal 1 instance of Lightning DMG equal to 200%/250%/360% of Ashveil's ATK to all enemy targets, until \"Gluttony\" becomes lower than 4 stack(s). If all enemy targets currently on the field have been dealt killing blows, the enhanced Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. will immediately end. Rancor: Enmity Reprisal Talent (Change) Ashveil starts with 2 Charge, up to a max of 3. After \"Bait\" is attacked by an on-field ally target, Ashveil regenerates a fixed amount of 8 Energy, then consumes 1 Charge to launch a Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against \"Bait,\" dealing Lightning DMG equal to 300%/375%/3,000% of Ashveil's ATK. If this Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. is enhanced, it does not consume Charge, deals Lightning DMG equal to 300%/375%/3,000% of Ashveil's ATK to all enemy targets, and additionally deals 1 instance of Lightning DMG equal to 300%/375%/3,000% of Ashveil's ATK to all enemies at the end. When using the Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This ef"
+  },
+  {
+    "h": "Serval (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Girls Band; ; DoT"
+      ],
+      "Base DMG Amplification": [
+        "400%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "100"
+      ],
+      "Name": [
+        "Synergistic Currents"
+      ],
+      "Type": [
+        "Skill, Ultimate"
+      ],
+      "Description": [
+        "Skill unleashes more Lightning Strikes, inflicting enemies with stackable DoTs, and increases the number of Lightning Strikes for the next Skill. Ultimate triggers DoTs on all enemies."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Lightning Flash Skill (Change) Deals Lightning DMG equal to 240%/300%/432% of Serval's ATK to one designated enemy, and Lightning DoT equal to 120%/150%/216% of Serval's ATK to adjacent targets, with a 80%/100%/120% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to inflict Shock on the attacked enemy targets, lasting for 2 turn(s). Then, additionally deals DMG a number of times equal to the number of \"Magnetic Scale\" stacks, with each hit dealing Lightning DoT equal to 520%/650%/963% of Serval's ATK to one random enemy, and inflicting the \"String Vibration Rock\" state on the attacked enemy target, lasting for 3 turn(s). Using this ability does not consume Skill Points.While in the Shock state, enemy targets take Lightning DoT equal to 416%/520%/748% of Serval's ATK at the start of each turn.While in the \"String Vibration Rock\" state, each stack causes the enemy target to take Lightning DoT equal to 208%/260%/374% of Serval's ATK at the start of each turn, stacking up to 100 time(s). Super Electromagnetic Performance! Talent (New) After using Skill, Serval gains 1 stack of \"Magnetic Scale,\" up to 12/18/24 stack(s). When entering combat, Serval gains 6/9/12 stack(s) of \"Magnetic Scale.\" Each stack increases the number of Bounces of Serval's Skill. Here Comes the Mechanical Fever Ultimate (Change) Deals Lightning DMG equal to 200%/250%/360% of Serval's ATK to all enemies, and extends the duration of the Shock state on Shocked enemy targets by 2 turn(s), causing all DoT debuffs currently placed on them to immediately produce DMG equal to 150%/200%/300% of their original DMG. "
+  },
+  {
+    "h": "Huohuo (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Heal, Support"
+      ],
+      "Bond": [
+        "; Little Giant; ; Heal"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "140"
+      ],
+      "Charge": [
+        "4"
+      ],
+      "Name": [
+        "Spirit Suppression Talisman"
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "When taking action, uses Skill on an enemy, reducing the DMG dealt by them and causing them to take additional True DMG after being attacked. Using Ultimate regenerates Energy for the squad and accumulates Charge to automatically heal teammates with low HP."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Fiend: Impeachment of Evil Skill (Change) Use during action. Huohuo acts at 160%/200%/240% SPDCauses the enemy with the highest current HP and its adjacent targets to gain 1 stack(s) of \"Spiritscorch,\" lasting for 2 turn(s) and up to 3 stack(s). For each stack of \"Spiritscorch\" held, the DMG they deal is reduced by 4%/6%/8%. For every 1 point of Height Huohuo has, this DMG is additionally reduced by 2%. After an ally squad member attacks an enemy target with \"Spiritscorch,\" each stack of \"Spiritscorch\" deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to 8%/12%/16% of the original DMG. For every 1 point of Height Huohuo has, each stack additionally deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to 4% of the original DMG. When the holder is defeated, \"Spiritscorch\" is preferentially transferred to the enemy target with the highest current HP that does not have \"Spiritscorch.\" Tail: Spiritual Domination Ultimate (Change) Use when Energy is full. Skill regenerates 30 Energy. At the start of the ally squad's turn, Huohuo regenerates 3 Energy.Regenerates Energy for all ally squad members (excluding this unit) by an amount equal to 20.0% of their respective Max Energy. At the same time, increases their ATK by 60.0%/80.0%/120.0% for 2 turn(s). Talisman: Protection Talent (New) At the start of combat, Huohuo gains 1/1/2 \"Spirit Protection Talisman,\" and when Huohuo uses her Ultimate, she gains 1 \"Spirit Protection Talisman,\" up to a maximum of 2/3/4 point(s) per battle. While possessing \"Spirit Protection Talisman,\" on-field ally characters will not take fatal damage. When an on-field ally character's HP drops below 30% of their Max HP, Huohuo consumes 1 \"Spirit Protection Talisman\" to restore HP to all on-field ally characters equal to 70%/80%/90% of their HP lost. Possession: Ethereal Metaflow Talent (Change) When an on-field ally's turn starts or when they use their Ultimate, restores HP equal to 4.5%/6.8%/9.0% of Huohuo's Max HP plus 120/180/240 for all on-field ally targets.When Huohuo provides healing to an ally target, dispels 1 debuff(s)DebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise. from that target. This effect can be triggered up to 6 time(s). The effect's trigger count refreshes after she uses her Ultimate. "
+  },
+  {
+    "h": "Blade (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; High-Cloud Quintet; ; Counter"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "130"
+      ],
+      "Name": [
+        "Immortality",
+        "Immortality"
+      ],
+      "Type": [
+        "Talent, Ultimate",
+        "Talent, Ultimate"
+      ],
+      "Description": [
+        "When Blade is knocked down, action value is not deducted, and he enhances himself, immediately restores HP, and uses a Follow-Up ATK. When receiving healing or a Shield, he consumes his HP instead.",
+        "After an on-field ally is attacked or consumes HP, Blade consumes his own HP to use a Follow-Up ATK. When taking action, Blade uses an Enhanced Basic ATK. When his HP is low, he enhances on-field allies and uses his Ultimate."
+      ],
+      "Charge": [
+        "5"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit Antimatter Legion",
+    "abilities": "On Field[] Ability Type Effect This Body Endures Talent (New) When Blade receives healing or a Shield, it is converted to consume this unit's HP equal to 50% of the healing or Shield Effect. Each single instance of conversion does not exceed 25% of his Max HP. When Blade's HP falls below 1% of his Max HP, he immediately converts his current HP to 100% of his Max HP, increases DMG dealt by this unit by 10%/15%/20%, which is stackable, and simultaneously uses 1 Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. with a DMG multiplier of 130%/162%/234%. This attack does not consume Charge, can trigger up to 2 time(s), and recovers 2 use(s) at the start of Blade's turn.When Blade's Max HP exceeds 12,000, for every 1,000 excess point(s), increases the conversion rate of healing and Shields in his unique Passive Ability by 1.0%, and increases DMG taken by this unit by 1%. Shuhu's Gift Talent (Change) When Blade sustains DMG or consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. A max of 1 Charge stack can be gained per action.When Charge stack reaches maximum, immediately launches 1 instance of Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. on all enemies, dealing Wind DMG equal to 130%/162%/234% of Blade's Max HP. After the Follow-Up ATK, consumes HP equal to 10% of his Max HP and all Charge. Death Sentence Ultimate (Change) Consumes HP equal to 20% of Max HP, deals Wind DMG to one enemy equal to 150%/187%/270% of his Max HP plus 120%/150%/216% of the tally of Blade's HP loss in the current battle. At the same time, deals Wind DMG to adjacent targets equal to 60.0%/75.0%/108.0% of his Max HP plus 60%/75%/108% of the tally of his HP loss in the current battle.The tally of Blade's HP loss in the current battle is capped at 90%/112%/162% of his Max HP. This value will be reset and re-accumulated after his Ultimate has been used. Entombment by Sword Talent (New) Blade is unaffected by DMG Mitigation effects, and every 1% of DMG Mitigation increases the DMG dealt by this unit by 1%. Off Field[] Ability Type Effect Shuhu's Gift Talent (Change) When entering combat, Blade consumes HP equal to 50% of his Max HP and enters the \"Hellscape\" state, increasing DMG dealt by this unit by 40%.When Blade consumes his HP, he gains 1 stack of Charge, stacking up to 5 times. When Charge reaches its m"
+  },
+  {
+    "h": "Hanya (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; Combo"
+      ],
+      "Base DMG Amplification": [
+        "200%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "140"
+      ],
+      "Name": [
+        "Karmic Wheel Sanction"
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "Skill inflicts Vulnerability on enemies, causing them to take extra DMG after being attacked. Ultimate grants the target \"Combo Rate\" and increases the ally squad's SPD and ATK."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Samsara, Locked Skill (Change) Use during action. Hanya acts at 160%/200%/240% SPDDeals Physical DMG equal to 320%/400%/576% of Hanya's ATK to one designated enemy and applies 3 stack(s) of the \"Burden\" state, deals Physical DMG equal to 200%/250%/360% of Hanya's ATK to other enemy targets, and increases DMG taken by all enemy targets by 30%/50%/80%, lasting for 2 turn(s).After each time the ally squad uses 2 instances of Basic ATK, Skill, or Ultimate on an enemy target with the \"Burden\" state, immediately recovers 1 Skill Point(s) for allies, removes 1 stack of \"Burden,\" and deals fixed DMG equal to 320%/400%/576% of base DMG to the holder. Ten-Lords' Decree, All Shall Obey Ultimate (Change) Use at max Energy. Skill regenerates 30 Energy.Causes a designated on-field ally to gain 30%/45%/60% \"Combo Rate\" and increases their SPD by an amount equal to 20%/28%/36% of Hanya's SPD. The SPD of other members in the ally squad also increases by an amount equal to 10%/14%/18% of Hanya's SPD, and the ally squad's ATK increases by 80%/120%/200%, lasting for 2 turn(s). Sanction Talent (Change) When the ally squad uses a Basic ATK, Skill, or Ultimate on an enemy target inflicted with \"Burden,\" the DMG dealt increases by 30%/50%/80%, lasting for 2 turn(s).Hanya has a 15%/20%/30% base \"Combo Rate.\" "
+  },
+  {
+    "h": "Aventurine (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Shield, DPS"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; Follow-Up ATK; ; Defender"
+      ],
+      "Base DMG Amplification": [
+        "200%"
+      ],
+      "Eidolon DMG Amplification": [
+        "10%"
+      ],
+      "Energy": [
+        "110",
+        "110"
+      ],
+      "Name": [
+        "Prisoner's Dilemma",
+        "Prisoner's Dilemma"
+      ],
+      "Type": [
+        "Skill",
+        "Skill, Ultimate"
+      ],
+      "Description": [
+        "Gains a new Follow-Up ATK that can attack all enemies. Using a Follow-Up ATK or Ultimate can Charge this ability. The higher Aventurine's Lucky Strike Rate, the faster it Charges. Provides more Shields and increases the squad's Lucky Strike Rate.",
+        "Gains a new Follow-Up ATK that can attack all enemies. Using a Follow-Up ATK or Ultimate can Charge this ability. The higher Aventurine's Lucky Strike Rate, the faster it Charges. Increases the squad's Lucky Strike Rate and provides a Shield when taking action."
+      ],
+      "Charge": [
+        "7"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Preservation of Grit Talent (New) Ally squad members gain 10%/15%/25% Lucky Strike Rate, and Aventurine gains an additional 10%/15%/25% Lucky Strike Rate. Roulette Shark Ultimate (Change) Randomly gains 1 to 7 points of \"Blind Bet.\" Then, inflicts \"Unnerved\" on one designated enemy target for 3 turn(s) and deals Imaginary DMG equal to 400%/500%/720% of Aventurine's DEF to that enemy target. When an ally target hits an \"Unnerved\" enemy target, the CRIT DMG dealt increases by 40.0%/60.0%/100.0%. Cornerstone Deluxe Skill (Change) Provides a \"Fortified Wager\" shield that blocks DMG equal to 36.0%/54.0%/72.0% of Aventurine's DEF plus 480/720/960 to all on-field allies for 3 turn(s). When gaining \"Fortified Wager\" repeatedly, the Shield effect can stack up to 300% of the Shield provided by the current Skill. The Winner Takes It All Talent (New) When Aventurine uses the Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. from Talent \"Shot Loaded Right\" or uses his Ultimate, he places an additional Bet. For every 3% Lucky Strike Rate, there is a 1% chance to directly trigger \"The Winner Takes It All,\" dealing Imaginary DMG equal to 1,200%/1,500%/2,160% of Aventurine's DEF to all enemy targets.When it is not triggered, he randomly obtains 1 to 9 points of \"Injection.\" Upon accumulating 10 point(s), Aventurine consumes 10 point(s) of \"Injection\" to trigger \"The Winner Takes It All.\" Off Field[] Ability Type Effect Cornerstone Deluxe Skill (Change) Use during action. Aventurine acts at 160%/200%/240% SPDProvides a \"Fortified Wager\" shield that blocks DMG equal to 36.0%/54.0%/72.0% of Aventurine's DEF plus 480/720/960 to all on-field allies for 3 turn(s). When gaining \"Fortified Wager\" repeatedly, the Shield effect can stack up to 300% of the Shield provided by the current Skill. Shot Loaded Right Talent (Change) At the start of combat, provides all on-field allies with a \"Fortified Wager\" Shield, which has a Shield Effect equal to 200% of the Shield Effect provided by his Skill, lasting for 3 turn(s). On-field allies with \"Fortified Wager\" have their Effect RES increased by 50.0%, and after they are attacked, Aventurine gains 2 point(s) of \"Blind Bet.\" On-field allies with \"Fortified Wager\" can resist Crowd Control debuff(s)Crowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Ac"
+  },
+  {
+    "h": "Hyacine (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Heal, DPS"
+      ],
+      "Bond": [
+        "; Beast Garden; ; Summon; ; Heal"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "140",
+        "140"
+      ],
+      "Name": [
+        "Sky, Clear Up!",
+        "Sky, Clear Up!"
+      ],
+      "Type": [
+        "Talent",
+        "Talent, Memosprite Skill, Memosprite Talent, Skill, Ultimate"
+      ],
+      "Description": [
+        "Can automatically heal on-field allies when their HP is low. Using Ultimate can recover the count. Increases the ally squad's SPD Amplification.",
+        "When taking action, uses Skill to heal on-field allies. Can automatically heal on-field allies when their HP is low. When at max Energy, uses Ultimate and recovers the auto-heal count. Increases the ally squad's SPD Amplification."
+      ],
+      "Charge": [
+        "4"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Rainbow Beneath Clear Skies Talent (New) When entering combat, Hyacine has 1 \"Rainbow of Warmest Sun.\" After Hyacine uses her Ultimate, she gains 1/1/2 \"Rainbow of Warmest Sun,\" up to 4 point(s). When any on-field ally character's current HP percentage is less than or equal to 30%, consumes 1 \"Rainbow of Warmest Sun\" and restores HP for all on-field allies equal to 30%/40%/50% of their respective Max HP. Clear Skies After Rain Talent (New) The ally squad's SPD Amplification increases by 20%/30%/50%. Transform! Little Ica! Summon (New) Only takes effect when the \"Summon\" Bond is active: Little Ica puts on Cool Sunglasses. Additionally records 20%/30%/50% × of the Outgoing Healing of other targets in the ally squad, and provides 20%/30%/50% × DMG Amplification for the ally squad. Off Field[] Ability Type Effect Rainbow Beneath Clear Skies Talent (New) When entering combat, Hyacine has 1 \"Rainbow of Warmest Sun.\" After Hyacine uses her Ultimate, she gains 1/1/2 \"Rainbow of Warmest Sun,\" up to 4 point(s). When any on-field ally character's current HP percentage is less than or equal to 30%, consumes 1 \"Rainbow of Warmest Sun\" and restores HP for all on-field allies equal to 30%/40%/50% of their respective Max HP. Clear Skies After Rain Talent (New) Hyacine is always in the \"After Rain\" state, increasing the ally squad's Max HP by 30.0%/40.0%/60.0% plus 600/800/1,200, and SPD Amplification by 20%/30%/50%. Hyacine's and Little Ica's CRIT Rate increases by 100%, and Outgoing Healing increases by 25%. Rainclouds, Time to Go! Memosprite Skill (Change) Deals Wind DMG to all enemies by an amount equal to 20%/25%/35% of the tally of healing done by Hyacine and Little Ica in the current battle, and clears 50% of this tally of healing. Take Sky in Hand Memosprite Talent (Change) Little Ica maintains 0 SPD, is immune to debuffsDebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise., and will not appear in the Action Order.If the HP of an ally target (except Little Ica) is reduced, then at the start of any target's turn or after any target takes action, Little Ica will consume 4% of their own Max HP and heal the ally target with reduced HP for an amount equal to 2.0%/4.0%/8.0% of Hyacine's Max HP plus 20/40/80.Little Ica gains 1 extra turnExtra TurnGain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used. and automatically cas"
+  },
+  {
+    "h": "Cyrene (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; The Grand Restaurant; ; Summon"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "24"
+      ],
+      "Name": [
+        "Vow and Verse"
+      ],
+      "Type": [
+        "Skill, Talent"
+      ],
+      "Description": [
+        "The Zone allows off-field allies to also deal True DMG, and Ultimate can activate off-field allies' Ultimates. At the start of a wave, additionally deals True DMG to all enemies."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Bloom, Elysium of Beyond Skill (Change) Gains 3 \"Recollection\" and deploys a Zone that lasts 2 turn(s), with its duration decreasing by 1 at each start of Cyrene's turn. While the Zone is active, for each instance of DMG dealt by the ally squad, deals 1 additional instance of True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to 24%/32%/40% of the original DMG. A Verse Unlike Any Before ♪ Talent (New) When using the Ultimate \"Verse ◦ Vow ∞,\" off-field characters' Ultimates can also be activated. After off-field memosprites take action, Cyrene gains 1 \"Recollection.\" Epics, As We've Written Talent (New) At the start of a wave and when a boss transitions phases, dispels all Crowd Control debuffsCrowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis. from this unit, and deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to 8%/16%/24% of this unit's Max HP and Ice DMG equal to 30%/40%/50% of Cyrene's Max HP to all enemies. Heroes, Ever Ablaze Summon (New) Takes effect only when the \"Summon\" Bond is active: Records (8%/16%/32% + 8% × ) of the non-True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. dealt by the ally squad to enemies. Overflow DMG is not recorded. After Demiurge takes action 2 time(s), deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to the recorded value to all enemies. This DMG is distributed among all enemies, and the recorded value is cleared. At the same time, deals Ice DMG equal to 30%/40%/50% of Cyrene's Max HP to all enemies. "
+  },
+  {
+    "h": "Tribbie (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support, DPS"
+      ],
+      "Bond": [
+        "; Little Giant; ; Follow-Up ATK"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "120",
+        "120"
+      ],
+      "Name": [
+        "Tribbie's Rocket Storage",
+        "Tribbie's Rocket Storage"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "After the ally squad attacks, Tribbie's Follow-Up ATK can fire more rockets. Her Skill increases the ally squad's Lucky Strike DMG.",
+        "After on-field allies attack, Tribbie regenerates Energy. When Energy is full, uses Ultimate to attack enemies. Tribbie's Follow-Up ATK can fire more rockets, and her Skill increases the ally squad's Lucky Strike DMG."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Where'd the Gifts Go Skill (Change) Gains \"Numinosity,\" lasting for 3 turn(s). This duration decreases by 1 at the start of this unit's every turn. While Tribbie has \"Numinosity,\" increases the ally squad's All-Type RES PENRES PENWhen dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type. by 24.0%/30.0%/45.0%, and Lucky Strike DMG by (15.0%/30.0%/60.0% + 15.0% × Height). Busy as Tribbie Talent (Change) After other on-field ally characters use Ultimate, Tribbie launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., dealing Quantum DMG equal to 18.0%/22.5%/32.4% of Tribbie's Max HP to all enemies. This effect triggers up to 1 time per character. After Tribbie uses Ultimate, resets the trigger count for other on-field ally characters and gains 12/16/20 \"Rocket Components.\" If the target is defeated before the Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. is launched, then launches the Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against new enemy targets entering the battlefield. Lotsa Lotsa Rockets Talent (New) After any target in the ally squad attacks, Tribbie gains 1 \"Rocket Components,\" up to a max of 18/24/30. When entering combat, Tribbie gains 8/12/16 \"Rocket Components.\" When using the Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., consumes all \"Rocket Components.\" For every 2 \"Rocket Components\" consumed, fires 1 extra Rocket, dealing Quantum DMG equal to 9.0%/11.2%/16.2% of Tribbie's Max HP to one random enemy. Off Field[] Ability Type Effect Where'd the Gifts Go Skill (Change) Use at the start of combat.Gains \"Numinosity.\" While Tribbie has \"Numinosity,\" increases the ally squad's All-Type RES PENRES PENWhen dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type. by 24.0%/30.0%/45.0%, and Lucky Strike DMG by (15.0%/30.0%/60.0% + 15.0% × Height). Guess Who Lives Here Ultimate (Change) Use at max Energy. Skill regenerates 30 Energy. The Talent's Follow-Up ATK regenerates 5 Energy. After an on-field ally target attacks, regenerates 2 Energy. Each target hit regenerates 1 Energy for Tribbie.Ac"
+  },
+  {
+    "h": "Acheron (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Intertwined Dreamscapes; ; AoE ATK"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "9"
+      ],
+      "Name": [
+        "Return to Nihility"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "When Acheron uses her Ultimate, each attack has a chance to instantly defeat the target. Upon ranking up, she gains more base On-Field Strength."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Ceaseless Rain Talent (New) When Acheron uses \"Rainblade\" and \"Stygian Resurge\" to deal DMG, there is a chance to deal fixed DMG to enemy targets equal to their current HP. Violet Skybreaker Talent (New) The number of Nihility characters required by the Trace \"The Abyss\" will also take off-field characters into account.\"Acheron's\" base On-Field Strength is increased. "
+  },
+  {
+    "h": "Himeko • Nova (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Trailblaze Silver Rail; ; Energy"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "150"
+      ],
+      "Name": [
+        "Starward Dream"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "After a teammate uses an Assist Skill, the Hits Per Action of Himeko • Nova's Ultimate increases, and simultaneously gains multiple buffs under two types of \"Companion Protocol.\" After a teammate uses their Ultimate, launches an extra Assist Skill. Off-field characters can also use Assist Skills."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Of Fire and Far Faring Talent (Change) While Himeko • Nova is on the field, immediately deploys the TerritoryTerritoryTerritory effects are unique in the battle. While it exists, other abilities with Territory effects cannot be used. \"Starblazer Visioscape,\" summoning \"Starblazer\" to the field and granting all ally characters 1 Assist SkillAssist SkillAn extra ability that can be granted to an ally target. Using an Assist Skill will also consume the current action turn. use. Ally characters can use Assist SkillAssist SkillAn extra ability that can be granted to an ally target. Using an Assist Skill will also consume the current action turn. to command Starblazer to attack enemies.Using Assist SkillAssist SkillAn extra ability that can be granted to an ally target. Using an Assist Skill will also consume the current action turn. is considered as Himeko • Nova using her Skill. Himeko • Nova gains 20% increased All-Type RES PENRES PENWhen dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type. and 80% increased CRIT DMG. When attacking, can ignore Weakness Types to reduce enemy Toughness. When breaking Weakness, triggers the Fire Weakness Break effect.When ally characters other than Himeko • Nova use their Assist SkillAssist SkillAn extra ability that can be granted to an ally target. Using an Assist Skill will also consume the current action turn., regenerates 4 Energy for them, and increases the usable count of \"Hyperluminal Particle Beam\" in Himeko • Nova's Ultimate by 1, up to a max of 12 times, resetting at the start of Himeko • Nova's turn. By Your Side Talent (New) After a Trailblaze CompanionTrailblaze CompanionsTrailblazer, Himeko, Himeko • Nova, March 7th, Evernight, Dan Heng, Dan Heng • Imbibitor Lunae, Dan Heng • Permansor Terrae, Welt, Sunday. character uses an Assist Skill, Himeko • Nova always enters the \"Companion Protocol: Verdict\" state, additionally increases all allies' CRIT DMG by 100%/150%/200% and additionally increases CRIT DMG dealt by Skills by 100%/150%/200%. Skill DMG dealt by Himeko • Nova is considered as Ultimate DMG.Off-Field Trailblaze CompanionTrailblaze CompanionsTrailblazer, Himeko, Himeko • Nova, March 7th, Evernight, Dan Heng, Dan Heng • Imbibitor Lunae, Dan Heng • Permansor Terrae, Welt, Sunday. characters can also use an Assist SkillAssist SkillAn extra ability that can be granted to an ally target. Using an Assist Skill will also consume the current action turn"
+  },
+  {
+    "h": "Luocha (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Heal, Support"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; Heal"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "100"
+      ],
+      "Name": [
+        "Unfading Flower",
+        "Unfading Flower"
+      ],
+      "Type": [
+        "Skill, Talent, Ultimate",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "Automatically heals low-HP teammates multiple times. Once deployed, the Talent's Zone exists permanently and additionally increases DMG dealt by the ally squad.",
+        "Activates a healing Zone, allowing on-field allies to restore HP after attacking. The Skill heals one on-field ally and accumulates \"Abyss Flower's Sprout,\" which can automatically heal targets with low HP."
+      ],
+      "Charge": [
+        "4"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Prayer of Abyss Flower Skill (Change) After using Skill, immediately restores one designated ally's HP equal to 60%/90%/120% of Luocha's ATK plus 800/1,200/1,600. Meanwhile, Luocha gains 1 stack(s) of \"Abyss Flower's Sprout.\"Luocha has 1 initial stack(s) of \"Abyss Flower's Sprout.\" When any ally's current HP percentage drops to 50% or lower, Luocha consumes 1 stack of \"Abyss Flower's Sprout\" to immediately trigger an effect equivalent to his Skill on this ally for 1 time (without consuming Skill Points). Cycle of Life Talent (Change) When entering combat, Luocha permanently deploys a Zone in this battle.After any enemy target in the Zone is attacked, the ally squad target using the attack immediately restores HP equal to 18.0%/27.0%/36.0% of Luocha's ATK plus 240/360/480. DMG dealt by the ally squad in the Zone increases by 30%/60%/120%. Death Wish Ultimate (Change) Removes 1 buff(s)BuffAll status effects that provide beneficial combat buffs, can be dispelled unless stated otherwise. from all enemies and deals all enemies Imaginary DMG equal to 200%/250%/360% of Luocha's ATK. At the same time, Luocha gains 1 stack of \"Abyss Flower's Sprout.\" Off Field[] Ability Type Effect Prayer of Abyss Flower Skill (Change) Use during action. Luocha acts at 160%/200%/240% SPD.Heals the on-field ally with the lowest current HP percentage for an amount equal to 64%/96%/128% of Luocha's ATK plus 400/600/800 and dispels 1 debuff(s)DebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise.. Meanwhile, Luocha gains 1 stack of \"Abyss Flower's Sprout\" (max 4 stacks).When any on-field ally's current HP percentage falls to 50% or below, Luocha immediately consumes 1 stack of \"Abyss Flower's Sprout\" to trigger 1 instance of the healing and debuffDebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise. dispelling effects equivalent to his Skill on this target. Cycle of Life Talent (Change) Deploys a Zone at the start of combat that increases the ally squad's DMG dealt by 30%/60%/120%.When any enemy target in the Zone is attacked by an on-field ally, the attacking on-field ally immediately restores HP by an amount equal to 32.0%/48.0%/64.0% of Luocha's ATK plus 400/600/800. Meanwhile, restores HP equal to 16%/24%/32% of Luocha's ATK plus 200/300/400 for other on-field allies. "
+  },
+  {
+    "h": "Aventurine • Waveflair (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Participant ID": [
+        "156"
+      ],
+      "Bond": [
+        "; Astropolis Merchant Guild; ; Elation"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "130"
+      ],
+      "Name": [
+        "Summer Drink"
+      ],
+      "Type": [
+        "Talent, Innate Trace"
+      ],
+      "Description": [
+        "Drink SoulGlad at the start of battle! Temporarily increases the star rating of 1 character with a lower cost rating than this unit by 1 star. Aventurine • Waveflair will simultaneously gain multiple effects from Traces."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Drink Up SoulGlad! Talent (New) Aventurine • Waveflair randomly invites 1 team member to Drink Up SoulGlad! When entering combat, temporarily increases the star rating of 1 character with a lower cost than Aventurine • Waveflair. Revel in Surging Waves Talent (New) Aventurine • Waveflair simultaneously gains multiple effects from the Trace “Revel in Raging Tides”: While on the field, increases ally squad’s Elation by 20%/30%/40%, and additionally increases Aventurine • Waveflair’s Elation by 80%/160%/240%. When Aventurine • Waveflair uses an Elation Skill and deals DMG, it is considered as launching a Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met.. After the ally squad uses an attack, Aventurine • Waveflair gains 2/3/4 of \"Certified Banger\"Certified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently. and 1/1/2 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.. When there are 3/2/1 Elation characters in the ally squad, AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.’s SPD increases by 20/50/100 points.While using Elation Skill, Aventurine • Waveflair can gain 100% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter"
+  },
+  {
+    "h": "Mortenax Blade (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "4"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Stellaron Hunters; ; AoE ATK"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "160",
+        "160"
+      ],
+      "Name": [
+        "Now I Am Become Blade",
+        "Now I Am Become Blade"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "Increases the DMG of the ally with the most equipment based on the number of equipment allies possess and deals Additional DMG after an attack.",
+        "When taking action, attacks all enemies. When entering combat, deploys a Zone that Weakens enemies and buffs allies, and the squad's attacks allow Mortenax Blade to use an additional Skill. Based on the allies' equipment count, enhances the team member with the most equipment."
+      ],
+      "Charge": [
+        "9"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Thousand-Fold Steel Talent (New) The team member with the most equipment gains \"Blade Quenching,\" increasing their DMG dealt by 50%/60%/80% + 5%/6%/8% × ally squad's equipment count, and after attacking, additionally deals Additional Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. of the corresponding Type to the target equal to 120%/150%/216% of Mortenax Blade's Max HP + 12.0%/15.0%/21.6% of Mortenax Blade's Max HP × ally squad's equipment count. Off Field[] Ability Type Effect A Rain of Blades Seals Fate Skill (Change) Use during action. Mortenax Blade acts at 160%/200%/240% SPDDeals Fire DMG equal to 100%/125%/180% of Mortenax Blade's Max HP to all enemies, and additionally deals 4 instance(s) of DMG, with each instance dealing Fire DMG equal to 40.0%/50.0%/72.0% of Mortenax Blade's Max HP to one random enemy. Fornax Ex Corpore Ultimate (Change) Use at the start of combat.Inflicts \"Balefire Bind\" on all enemies. While in the \"Balefire Bind\" state, the target's DEF decreases by 30% and DMG received increases by 50%/60%/80%. Deploys a Zone. While the Zone is active, Mortenax Blade gains the \"Infinite Fury\" state. In the \"Infinite Fury\" state, increases CRIT Rate by 20% and CRIT DMG by 60%/90%/120%, unlocks Skill, and gains a new Ultimate \"Tenax Per Ignem.\" Tenax Per Ignem Ultimate (Change) Use at max Energy. Skill regenerates 30 Energy.Deals Fire DMG equal to 400%/500%/720% of Mortenax Blade's Max HP to all enemies. All Karma Comes Due Talent (Change) While the Zone is active, after each time the ally squad attacks an enemy, inflicts the \"Balefire Bind\" state on the corresponding enemy target and grants Mortenax Blade 1 Charge. When the Charge reaches 9 points, consumes 9 points, regenerates 25.0 Energy, and causes Mortenax Blade to use his Skill 1 extra time. This Skill is considered as a Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met..While the Zone is active, DMG dealt by ally squad increases by 50%/60%/80%, Ultimate DMG dealt increases by 75%/90%/120%, and DMG dealt by Mortenax Blade additionally increases by 75%/90%/120%. Thousand-Fold Steel Talent (New) The team member with the most equipment gains \"Blade Quenching,\" increasing their DMG dealt by 50%/60%/80% + 5%/6%/8% × ally squad's equipment count, and after attacking, additionally deals Additional Additional DMGAdditional"
+  },
+  {
+    "h": "Feixiao (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; Follow-Up ATK"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "12"
+      ],
+      "Name": [
+        "Veteran Merlin's Claw"
+      ],
+      "Type": [
+        "Talent, Ultimate"
+      ],
+      "Description": [
+        "After increasing this unit's star rating or using Ultimate, this unit's \"Valor Rank\" can permanently increase to evolve the Ultimate. Off-field attacks also provide \"Flying Aureus.\""
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Veteran Merlin's Claw Talent (New) After Feixiao uses her Ultimate, she gains 1 point of \"Valor,\" which can permanently increase this unit's \"Valor Rank\" to evolve the Ultimate.When Feixiao becomes an \"Ensign,\" each hit of the Ultimate additionally deals Wind DMG equal to 60%/66%/72% of Feixiao's ATK to adjacent targets.When Feixiao promotes to \"Sky Cavalry,\" the Ultimate can unleash an additional 3 hit(s) of \"Boltsunder Blitz\" or \"Waraxe Skyward.\"When Feixiao promotes to \"Cloud Marshal,\" each hit of the Ultimate evolves to deal additional Wind DMG equal to 60%/66%/72% of her ATK to all enemy targets except the primary target.When Feixiao promotes to \"Arbiter-General,\" the Ultimate can unleash another 6 hit(s) of \"Boltsunder Blitz\" or \"Waraxe Skyward.\"When Feixiao promotes to \"Arbiter-General,\" for every 2 point(s) of \"Valor\" Feixiao gains, the Ultimate's DMG multiplier increases by 2%/3%/4%. Terrasplit Ultimate (Change) Deals Wind DMG to one designated enemy target, up to 700%/770%/840% of Feixiao's ATK. During this time, can ignore Weakness Type to reduce the target's Toughness. When the target is not Weakness BrokenWeakness Break StateWhen enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions., Feixiao's Weakness Break Efficiency increases by 100%.During the attack, Feixiao first launches \"Boltsunder Blitz\" or \"Waraxe Skyward\" on the target, for a total of 6 time(s). At the end, deals Wind DMG equal to 160%/176%/192% of Feixiao's ATK to the target. Thunderhunt Talent (Change) Can activate Ultimate when \"Flying Aureus\" reaches 6 point(s), accumulating up to 12 point(s). For every 2 attack(s) by on-field allies or every 1 attack(s) by off-field allies, Feixiao gains 1 point of \"Flying Aureus.\" Feixiao's Ultimate attacks do not count toward this number.After ally squad members (except Feixiao) attack an enemy target, Feixiao immediately launches a Follow-up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against the primary target, dealing Wind DMG equal to 110% of Feixiao's ATK. If there is no primary target available to attack, Feixiao attacks one random enemy instead. This effect can only trigger once per turn, and the trigger count resets at the start of Feixiao's turn. When using this attack, increases DMG dealt by this unit by 60%, lasting for 2 turn(s). Boltsunder Blitz Ultimate (Change) Deals Wind "
+  },
+  {
+    "h": "Jingliu (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; High-Cloud Quintet; ; Combo"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "140"
+      ],
+      "Name": [
+        "Coldmoon Sword Immortal",
+        "Coldmoon Sword Immortal"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "The Enhanced Skill has a chance to consume all Charge to deal additional DMG. Afterward, triggers \"Spectral Transmigration\" again and recovers Charge, and increases the ally squad's DMG.",
+        "When taking action and using an Enhanced Skill, has a chance to consume all Charge to deal extra DMG. Afterward, triggers \"Spectral Transmigration\" again and recovers Charge, and increases the ally squad's DMG."
+      ],
+      "Charge": [
+        "5"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Moon On Glacial River Skill (Change) Deals Ice DMG equal to 150%/187%/270% of Jingliu's Max HP to one designated enemy, and Ice DMG equal to 75%/93%/135% of Jingliu's Max HP to adjacent targets. When using Enhanced Skill, Jingliu consumes 1 stack(s) of \"Syzygy,\" with a 30% chance to consume all \"Syzygy.\" For each stack consumed, the multiplier of this attack increases by 50%/62%/90%, and additionally increases by 100%/125%/180% when consuming all \"Syzygy.\" Crescent Transmigration Talent (Change) When entering combat, Jingliu enters the \"Spectral Transmigration\" state, and her CRIT Rate increases by 50%. Then, Jingliu's Skill \"Transcendent Flash\" is enhanced to \"Moon On Glacial River,\" and only this enhanced Skill is available for use in battle. When she enters the \"Spectral Transmigration\" state for the first time, her action advancesAction AdvanceReduces the target's waiting interval before the next action. by 100%. When Jingliu uses an attack in the \"Spectral Transmigration\" state, she consumes HP from on-field ally teammates equal to 5% of their respective Max HP (this cannot reduce HP to below 1). During the \"Spectral Transmigration\" state, when ally targets receive DMG or consume HP, Jingliu gains 1 stack of \"Moonlight.\" Each \"Moonlight\" stack increases Jingliu's CRIT DMG by 44%/55%/66%, stacking up to 5 time(s). Jingliu cannot enter the \"Spectral Transmigration\" state again until the current \"Spectral Transmigration\" state ends. \"Syzygy\" can stack up to 5 time(s). When \"Syzygy\" stacks become 0, Jingliu reenters the \"Spectral Transmigration\" state. Refined Spirit, Evil Vanquished Talent (New) Jingliu has 20%/25%/35% base \"Combo Rate.\" When Jingliu enters the \"Spectral Transmigration\" state, she restores \"Syzygy\" to 3 stack(s) and increases DMG dealt by the ally squad by 60%/80%/100%, lasting for 3 turn(s). Additionally, after Jingliu consumes teammates' HP when using an attack in the \"Spectral Transmigration\" state, she restores HP to them equal to 80% of the amount consumed. Off Field[] Ability Type Effect Moon On Glacial River Skill (Change) Use during action. Jingliu acts at 160%/200%/240% SPD.Deals Ice DMG equal to 300%/375%/540% of Jingliu's Max HP to one designated enemy, and Ice DMG equal to 150%/187%/270% of Jingliu's Max HP to adjacent targets. When using Enhanced Skill, Jingliu consumes 1 stack(s) of \"Syzygy,\" with a 30% chance to consume all \"Syzygy.\" For each stack of \"Syzygy\" consumed, the multiplier of this"
+  },
+  {
+    "h": "Jiaoqiu (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "Support, DPS"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; DoT"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "10%"
+      ],
+      "Energy": [
+        "100"
+      ],
+      "Name": [
+        "Foxian Counselor"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "Enemies with \"Ashen Roast\" take increased DoT. While the Zone is active, there is a chance to additionally trigger DoT at the start of enemy turns."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Quartet Finesse, Octave Finery Talent (Change) When Jiaoqiu hits an enemy with Basic ATK, Skill or Ultimate, there is a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to inflict 1 stack of \"Ashen Roast\" on them. At 1 stack, increases DMG received by the enemy by 12.0%/15.0%/18.0% and DoT received by an additional 12.0%/15.0%/18.0%. Then, each subsequent stack increases DMG received by 4.0%/5.0%/6.0% and DoT received by an additional 4.0%/5.0%/6.0%.\"Ashen Roast\" is capped at 5 stack(s) and lasts for 2 turn(s).When an enemy target is afflicted with \"Ashen Roast,\" they are also considered as being Burned at the same time, taking Fire DoT equal to 360%/450%/648% of Jiaoqiu's ATK at the start of each turn. Roasted! Talent (New) At the start of combat, immediately regenerates 50 Energy. While the Zone is active, when an enemy target's turn starts, there is a 50%/60%/70% chance to trigger 2/3/4 of their DoT states to produce 1 extra instance of DMG. Each stack of \"Ashen Roast\" increases the trigger chance by 10%. "
+  },
+  {
+    "h": "Fu Xuan (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Heal, Support"
+      ],
+      "Bond": [
+        "; Little Giant; ; Counter; ; Defender"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "135"
+      ],
+      "Charge": [
+        "5"
+      ],
+      "Name": [
+        "Foreseen, Foreknown, Foretold"
+      ],
+      "Type": [
+        "Talent, Ultimate"
+      ],
+      "Description": [
+        "On-field characters distribute DMG taken and grant buffs to the ally squad. When Energy is full, use Ultimate to attack enemies and gain Charge to automatically heal teammates with low HP. Increasing Shield strength regenerates more Energy."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Universal Matrix of Prescience Talent (New) Activates \"Universal Prescience\" at the start of combat. When on-field ally characters are attacked, DMG taken is reduced by 10%/15%/30% and distributedDistributeBefore DMG is calculated, distribute a part of the attacking unit's DMG to another target (or multiple other targets), with the target hit by the attack taking the rest of the DMG. DMG distributed to other targets cannot be distributed again. among all on-field characters. While \"Universal Prescience\" is active, the ally squad's Max HP increases by an amount equal to 3%/6%/9% of Fu Xuan's Max HP + Height × 3%, DMG dealt increases by 10%/20%/30% + Height × 10%, and CRIT Rate increases by 12%.When the \"Counter\" Bond is active, more DMG is distributedDistributeBefore DMG is calculated, distribute a part of the attacking unit's DMG to another target (or multiple other targets), with the target hit by the attack taking the rest of the DMG. DMG distributed to other targets cannot be distributed again. to on-field Slot 1. Master Diviner Talent (New) When entering combat, Fu Xuan has 1/2/3 point(s) of \"Defy Fate,\" up to a maximum of 4/4/5 point(s).When an on-field ally character's HP falls below 40%, Fu Xuan consumes 1 \"Defy Fate\" to restore HP to them and adjacent characters equal to 40%/50%/65% of the target's Max HP and increase the DMG dealt by the ally squad by 20%/40%/60%, lasting for 2 turn(s). Defender Talent (New) For every 5 Shield Strength Fu Xuan has, her Energy Regeneration Rate increases by 1%. Woes of Many Morphed to One Ultimate (Change) Use at full Energy. After an on-field ally arget is attacked, regenerates 6 EnergyDeals Quantum DMG equal to 120%/150%/216% of Fu Xuan's Max HP to all enemies, gains 1 \"Defy Fate,\" and restores HP for all on-field allies equal to 4%/6%/8% of Fu Xuan's Max HP plus 120/180/240. "
+  },
+  {
+    "h": "Castorice (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; The Grand Restaurant; ; Summon"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "120000"
+      ],
+      "Name": [
+        "Newbud of Netherwing",
+        "Newbud of Netherwing"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Talent, Skill, Memosprite Talent"
+      ],
+      "Description": [
+        "Netherwing's overflow HP will be converted into Castorice's \"Newbud\" after this unit disappears, and Skill can deal more DMG.",
+        "When Castorice takes action, she uses her Skill to attack enemies, consumes on-field HP, and accumulates \"Newbud.\" When fully charged, Netherwing attacks all enemies and increases the DMG they take."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Silence, Wraithfly's Caress Skill (Change) Consumes 15% of all allies' current HP. Deals Quantum DMG equal to 60%/75%/108% of Castorice's Max HP to one designated enemy and Quantum DMG equal to 40%/50%/72% of Castorice's Max HP to adjacent targets.If the current HP is insufficient, reduces the current HP down to 1.If Netherwing is on the battlefield, the Skill becomes \"Boneclaw, Doomdrake's Embrace\" instead. Boneclaw, Doomdrake's Embrace Skill (Change) Consumes 15% of the current HP of all allies (except Netherwing). Castorice and Netherwing launch Joint ATKJoint AttackMultiple targets respectively use attacks on enemy targets in one action. on the targets, dealing Quantum DMG equal to 40.0%/50.0%/72.0% and 60.0%/75.0%/108.0% of Castorice's Max HP to all enemies.If the current HP is insufficient, reduces the current HP down to 1. Desolation Across Palms Talent (Change) For each point of HP lost by all ally targets, Castorice gains 1 \"Newbud.\" When \"Newbud\" reaches its maximum limit, Ultimate can be activated. When allies lose HP, the DMG dealt by Castorice and Netherwing increases by 20%/30%/40%, stacking up to 3 time(s) and lasting for 3 turn(s). The \"Newbud\" cap is fixed at 120,000, and 35% of Netherwing's overflow HP will be recorded, granting Castorice an equal amount of \"Newbud\" after it disappears.While Netherwing is on the field, \"Newbud\" cannot be gained through Talent. For each point of HP lost by all ally targets except Netherwing, it will be converted into an equal amount of HP for Netherwing. When the number of ally squad characters currently on the field in the team is (less than 4)/5/6/7, Castorice gains an additional 120%/70%/40%/20% \"Newbud.\" Netherwing Storm Surge Summon (New) Takes effect only when the \"Summon\" Bond is active: In this battle, for every 1 time Netherwing is summoned, gain 1 stack of \"Draconic Might\": Each stack increases the DMG multiplier when Netherwing uses \"Wings Sweep the Ruins\" by 2%/4%/8% × . Off Field[] Ability Type Effect Desolation Across Palms Talent (Change) When entering combat, summons Netherwing. \"Newbud\" cap is fixed at 120,000. For every 1 HP lost by on-field ally targets, Castorice gains 1 \"Newbud.\" After an on-field ally target receives healing, 100% of the healing amount is converted into \"Newbud.\" When \"Newbud\" reaches its maximum limit, Netherwing uses \"Wings Sweep the Ruins\" and disappears after use, then Netherwing is summoned again. When an on-field ally target suffer"
+  },
+  {
+    "h": "Cipher (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Beast Garden; ; AoE ATK"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "130"
+      ],
+      "Name": [
+        "Tricksy Godspeed"
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "Can use Skill and Ultimate to deal DMG to all enemies. Possesses the special equipment \"Coin of Whimsy,\" which accumulates Charge when enemies are defeated to increase the Talent's Record accumulation multiplier, and provides Gold Coins before the Boss Node."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Hey, Jackpot for the Taking Skill (Change) Use during action. Cipher acts at 160%/200%/240% SPD.Has a 120% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to Weaken all enemies, reducing their DMG dealt by 10%/12%/15% and increasing their DMG received by 20%/25%/30%. Increases Cipher's ATK by 40%/60%/80% for 2 turn(s), and deals Quantum DMG equal to 200%/250%/360% of Cipher's ATK to all enemies. Yours Truly, Kitty Phantom Thief! Ultimate (Change) Use at max Energy. Skill gains 30 Energy. Follow-Up ATK gains 10 Energy.Deals Quantum DMG equal to 280%/350%/504% of Cipher's ATK to one designated enemy. Then, deals True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to 25% of the current tally kept by Talent to the one designated enemy. Moreover, deals Quantum DMG equal to 160%/200%/288% of Cipher's ATK alongside True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. equal to 75% of the current tally kept by Talent to all enemies. And this True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. is distributed evenly among all targets of this ability. The Hospitable Dolosian Talent (Change) Increases DMG taken by all enemies by 30%/40%/50%. When Cipher uses Skill or when there are no enemy targets in the \"Patron\" state on the field, Cipher immediately causes one enemy target with the highest Max HP on the field to become the \"Patron.\" When Cipher uses her Ultimate, she causes the primary target of her Ultimate to become \"Patron.\" The \"Patron\" state only takes effect on the most recent target.After the \"Patron\" gets attacked by other members of the ally squad, Cipher immediately launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against all enemies, dealing Quantum DMG equal to 240%/300%/432% of Cipher's ATK. This effect can trigger up to 1 time(s) per turn, and this trigger count resets at the start of Cipher's turn.Cipher will record 20%/24%/32% of the non-True DMGTrue DMGNon-Type DMG that is not affected by any effects. This DMG is not considered as launching 1 attack. dealt by ally squad to the \"Patron,\" and 10%/12%/16% of the non-True DMG"
+  },
+  {
+    "h": "Rappa (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Girls Band; ; Break"
+      ],
+      "Base DMG Amplification": [
+        "75%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Name": [
+        "Dazzling Ninjutsu"
+      ],
+      "Type": [
+        "Basic ATK, Talent"
+      ],
+      "Description": [
+        "Always in the \"Sealform\" state. When taking action, launches an Enhanced Basic ATK that reduces Toughness while ignoring Weakness. Each time an enemy is Broken, enhances Rappa's next attack and increases her SPD."
+      ]
+    },
+    "equip": "Antimatter Legion",
+    "abilities": " Ability Type Effect Ningu: Demonbane Petalblade Basic ATK (Change) Use during action. Rappa acts at 160%/200%/240% SPD.Launches \"Ningu: Demonbane Petalblade.\" The first 2 hits deal Imaginary DMG equal to 160%/200%/288% of Rappa's ATK to one designated enemy and Imaginary DMG equal to 80%/100%/144% of Rappa's ATK to adjacent targets, and the 3rd hit deals Imaginary DMG equal to 160%/200%/288% of Rappa's ATK to all enemies.Enhanced Basic ATK will not recover Skill Points. Attacking enemies that don't have Imaginary Weakness can also reduce Toughness, whose effect is equal to 50% of the original Toughness Reduction. When Breaking Weakness, triggers the Imaginary Weakness Break effect. Ninja Tech: Endurance Gauge Talent (Change) When entering combat, Rappa initially gains 10 points of Charge. Each time an enemy target is Weakness Broken, Rappa gains 1 Charge, and additionally gains 4 points when a boss is Weakness Broken. Each point of Charge increases Rappa's SPD by 2. When Rappa next launches the third hit of \"Ningu: Demonbane Petalblade,\" additionally deals Break DMG equal to 200%/250%/360% of Rappa's Imaginary Break DMG to all enemies. This DMG can ignore Weakness Type to reduce 5 Toughness, consuming all Charge. Each point of Charge increases this Break DMG multiplier by 70%/85%/120%. After the attack ends, SPD and Hits Per Action are restored to their initial state.When Breaking Weakness, triggers the Imaginary Weakness Break effect. Ninja Seal Talent (New) When entering combat, permanently enters the \"Sealform\" state, increasing Weakness Break Efficiency by 50% and Break Effect by 100%/150%/200%. After Rappa uses Enhanced Basic ATK to deal DMG to an enemy target in the Weakness Broken stateWeakness Break StateWhen enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions., converts the Toughness Reduction of this instance of DMG into 1 instance of 50%/75%/100% Super Break DMGSuper Break DMGSuper Break DMG increases with higher Break Effect, higher Toughness Reduction of the attack, and higher character levels.Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.Super Break DMG is also considered Break DMG..When an enemy target's Weakness is Broken, Break DMGBreak DMGBreak DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.Break DMG cannot CRIT Hit and is not affected by DMG Boost effects. taken increases by 30%/40%/60%, lasting for 2 t"
+  },
+  {
+    "h": "The Dahlia (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Intertwined Dreamscapes; ; Break"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "130",
+        "130"
+      ],
+      "Name": [
+        "Dance! Dance! Dance!",
+        "Dance! Dance! Dance!"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "Turns all ally squad characters into \"Dance Partners,\" and increases the squad's All-Type RES PEN based on the total star rating of all \"Dance Partners.\"",
+        "Enemies can take Super Break DMG even when not Weakness Broken. All ally squad characters become \"Dance Partners.\" \"Dance Partners\" have their Break Effect increased and can deal Super Break DMG when reducing Toughness. The ally squad's All-Type RES PEN increases based on the total star rating of \"Dance Partners.\""
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Who's Afraid of Constance? Talent (Change) When entering combat, The Dahlia regenerates 35/35/65 Energy and makes all characters in the ally squad \"Dance Partners.\" Each \"Dance Partner\"'s star rating increases the ally squad's All-Type RES PENRES PENWhen dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type. by 1.0%/1.5%/2.0%. After a \"Dance Partner\" attacks a Weakness BrokenWeakness Break StateWhen enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions. enemy target, the Toughness Reduction from this attack will be converted into 1 instance of Super Break DMGSuper Break DMGSuper Break DMG increases with higher Break Effect, higher Toughness Reduction of the attack, and higher character levels.Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.Super Break DMG is also considered Break DMG. at 60%.After an enemy target gets attacked by other \"Dance Partners,\" The Dahlia launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. and deals 5 instance(s) of DMG, each dealing Fire DMG equal to 30% of The Dahlia's ATK to one random enemy. After each instance of DMG dealt to a Weakness BrokenWeakness Break StateWhen enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions. enemy target, the Toughness Reduction from this DMG will be converted into 1 instance of Super Break DMGSuper Break DMGSuper Break DMG increases with higher Break Effect, higher Toughness Reduction of the attack, and higher character levels.Super Break DMG cannot CRIT Hit and is not affected by DMG Boost effects.Super Break DMG is also considered Break DMG. at 200%.This effect can trigger up to 1/2/2 time(s) per turn. If the target is defeated before the Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. is used, it will be launched at one random enemy instead. Off Field[] Ability Type Effect Lick... Enkindled Betrayal Skill (Change) Use at the start of combat.Deploys and maintains a Zone. Then, deals Fire DMG equal to 160%/200%/288% of The Dahlia's ATK to one enemy and their adjacent targets.While the Zone lasts, enhances ally squad's Weakness Break Efficiency by 50%. Toughness Reduction taken by enemy targets not in Weakness Broken s"
+  },
+  {
+    "h": "Silver Wolf LV.999 (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Participant ID": [
+        "999"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Stellaron Hunters; ; Elation"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "60"
+      ],
+      "Name": [
+        "!? Top Player!?"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "\"Hidden MMR\" rank cap increases by 1. Enhanced Basic ATK used during an extra turn does not consume uses, and Basic ATK gains the \"Aha\" stat bonus. Upon initial deployment and star rating upgrade, can open the console (?) to enhance this unit."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Super Genius Hacker Talent (New) Increases the max rank of \"Hidden MMR\" by 1. Upon reaching 180 points, increases the DMG Amplification of \"Silver Wolf LV.999\" by 15%/20%/25%. \"Awesome Shades\" can be equipped to increase the max rank. During transformation, using Enhanced Basic ATK in an extra turn does not consume uses.When entering combat, gains 60 points of \"Hidden MMR.\" Banned Top Player Talent (New) Silver Wolf LV.999 was banned by the system for freely manipulating her own cost in Currency Wars, but she modded the console to continue hacking into Currency Wars. When deployed for the first time or upon reaching 2/3-star, the console (?) can be turned on to modify this unit. Hacker's Mirth Talent (New) While Silver Wolf LV.999 uses her Elation Skill, she can gain 100% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.'s On/Off-Field Strength Increase, DMG Amplification, Lucky Strike Rate, Lucky Strike DMG, Break Efficiency, and Break Effect.While Silver Wolf LV.999 uses her Basic ATK, she can gain 60%/70%/80% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.'s On/Off-Field Strength Increase, DMG Amplification, Lucky Strike Rate, Lucky Strike DMG, Break Efficiency, and Break Effect. Hacking Component[] Equipment Tags Stats Effect Data Copier Lv. 1 ComponentCopy SPD Amplification 10% For every 3 battle(s) the wearer participates in, obtain a 1-star copy of this unit.There is also a 30% chance to gain a 1-star copy of this unit whenever the wearer is obtained thr"
+  },
+  {
+    "h": "Trailblazer (Elation) (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Participant ID": [
+        "120"
+      ],
+      "Bond": [
+        "; Trailblaze Silver Rail; ; Stellaron Hunters; ; Energy"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "160",
+        "160"
+      ],
+      "Name": [
+        "Popular Streamer",
+        "Popular Streamer"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Ultimate, Talent, Elation Skill, Innate Trace"
+      ],
+      "Description": [
+        "Makes the Ultimate target a \"Popular Streamer.\" After they use their Ultimate, they can immediately use it 1 extra time for free. If unable to do so, they gain 1 extra turn. Increases Elation for Elation team members, and increases DMG for other team members.",
+        "Can use Skill to attack enemies, and allows the target of the Ultimate to immediately use their Ultimate 1 extra time for free after using it. If unable to do so, they gain 1 extra turn. Increases Elation for Elation team members, and increases DMG for other team members."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect That Smile Hits Different Talent (Change) Regenerates a fixed 10 Energy and gains 3/4/6 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG. after using an attack.When the Trailblazer possesses \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently.,\" their Skill additionally deals Lightning Elation DMGElation DMGThe more Punchline taken into account, and the higher the Elation and Character Level, the greater the Elation DMG dealt.Elation DMG is not affected by DMG Boost effects. equal to 30%/37%/54% to all enemies. This DMG is calculated using the highest \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently.\" value among the ally squad.Increases Elation for Elation members in the ally squad by 20%/40%/80%, and increases the DMG dealt by other members by 20%/40%/80%. Ultimate Chain Talent (New) After using Ultimate, gains 1 Charge, possessing up to a max of 1/2/3 Charge, and makes a target that is not the Trailblazer the \"Popular Streamer.\" This effect only applies to the most recent target. After the \"Popular Streamer\" uses their Ultimate, consumes 1 Charge to immediately use Ultimate 1 time for free. If the Ultimate cannot be used at this time, gains 1 extra turnExtra TurnGain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used.. Nameless's Quip Talent (New) While using their Elation Skill, the Trailblaz"
+  },
+  {
+    "h": "Yao Guang (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "3"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Participant ID": [
+        "116"
+      ],
+      "Bond": [
+        "; Astropolis Merchant Guild; ; Elation"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "180"
+      ],
+      "Name": [
+        "Great Fortune"
+      ],
+      "Type": [
+        "Basic ATK, Skill, Ultimate, Elation"
+      ],
+      "Description": [
+        "After the ally squad attacks, deals Additional DMG to all enemies multiple times. Attacks enemies when taking action. When Energy is full, uses Ultimate and additionally gains Punchline."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Whistlebolt Sings Joy Basic ATK (Change) Use during action. Yao Guang acts at 160%/200%/240% SPD.Deals Physical DMG equal to 100%/125%/180% of Yao Guang's ATK to one designated enemy and Physical DMG equal to 40%/50%/72% of Yao Guang's ATK to its adjacent targets. Decalight Unveils All Skill (Change) Used when entering combat.Deploys a Zone. While the Zone is active, increases the ally squad's Elation by an amount equal to 20.0%/24.0%/28.0% of Yao Guang's Elation. After Yao Guang uses Basic ATK, gains 3/4/6 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.. Hexagram of Feathered Fortune Ultimate (Change) Use at full Energy. Basic ATKs regenerate 20 Energy. After Aha Instant ends, Yao Guang regenerates 20 Energy.Gains 5/7/10 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.. Immediately grants AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed. 1 extra turnExtra TurnGain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used. where a fixed amount of 20/30/40 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG. is taken into account. During this turn, Elation DMGElation DMGThe more Punchline taken into account, and the higher the Elation and Character Level, the greater the Elation DMG dealt.Elation DMG is not affected by DMG Boost effects. dealt is 100% of original DMG. This turn does not consume PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG., and increases the ally squad's All-Type RES PENRES PENWhen dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type. by 20"
+  },
+  {
+    "h": "Natasha (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Heal, DPS"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; DoT; ; Heal"
+      ],
+      "Base DMG Amplification": [
+        "200%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "90"
+      ],
+      "Charge": [
+        "3"
+      ],
+      "Name": [
+        "Miracle Cure"
+      ],
+      "Type": [
+        "Basic ATK, Ultimate, Talent"
+      ],
+      "Description": [
+        "When taking action, uses Basic ATK on an enemy and inflicts Bleed. When Energy is full, uses Ultimate to heal on-field allies. Automatically heals teammates with low HP."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Behind the Kindness Basic ATK (Change) Use during action. Natasha acts at 160%/200%/240%/280% SPD.Deals Physical DMG equal to 160%/200%/288%/448% of Natasha's ATK to one designated enemy and Physical DMG equal to 80%/100%/144%/224% of Natasha's ATK to adjacent targets. There is a 100%/120%/140%/160% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to inflict Bleed on hit targets. While Bleeding, the enemy target takes Physical DoT equal to 10.0% of their Max HP at the start of each turn. This DMG will not exceed 1,000.0%/1,250.0%/1,800.0%/2,800.0% of Natasha's ATK, lasting for 3 turn(s). Gift of Rebirth Ultimate (Change) Regenerates 30 Energy after using Basic ATK. Use at Max Energy.Immediately restores HP for all on-field allies equal to 24.0%/36.0%/48.0%/60.0% of Natasha's Max HP plus 600/900/1,200/1,500, dispels 1 debuff from all on-field allies, and grants \"Continuous Healing\" to them, lasting for 2 turn(s). When an on-field ally has \"Continuous Healing,\" at the start of their turn, restores HP for them equal to 16.0%/24.0%/32.0%/40.0% of Natasha's Max HP plus 400/600/800/1,000. Innervation Talent (Change) When any on-field ally character's current HP percentage is 30% or lower, Natasha consumes 1 Charge to restore HP for them equal to 32.0%/48.0%/64.0%/80.0% of Natasha's Max HP plus 800/1,200/1,600/2,000. When entering combat, Natasha has 1/1/2/2 Charge. For every 1 enemies defeated, Natasha gains 1 Charge, up to 3 Charge.Ally squad ATK's increases by 40%/60%/80%/100%. "
+  },
+  {
+    "h": "Sparkle (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Little Giant; ; Intertwined Dreamscapes; ; Elation"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "110"
+      ],
+      "Name": [
+        "Mask Trick"
+      ],
+      "Type": [
+        "Ultimate"
+      ],
+      "Description": [
+        "The Ultimate additionally increases DMG taken by enemies. When \"Aha Instant\" is present on the field, additionally gains Punchline."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect The Hero with a Thousand Faces Ultimate (Change) Recovers 6 Skill Point(s) for allies. If Skill Points overflow when recovered, records the excess Skill Points, up to a max of 10 point(s). When an ally character's turn ends, if Skill Points are below the max limit, Sparkle consumes the recorded value to recover Skill Points for allies until the max limit is reached. Then, grants all allies \"Cipher\" for 3 turn(s). For ally targets with \"Cipher,\" each stack of the DMG Boost effect triggered by Sparkle's Talent additionally increases by 6.0%. Additionally, grants Sparkle \"Riddle,\" increasing DMG taken by all enemies by (6%/12%/18%/24% + 6% × Height), lasting for 3 turn(s).When \"Aha Instant\" is present on the field, gains 10/20/30/40 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.. "
+  },
+  {
+    "h": "Bailu (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Heal"
+      ],
+      "Bond": [
+        "; High-Cloud Quintet; ; Combo; ; Heal"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Name": [
+        "Eternal Life"
+      ],
+      "Type": [
+        "Skill, Talent"
+      ],
+      "Description": [
+        "Heals on-field allies when taking action. After entering combat, applies \"Invigoration\" to on-field allies, restoring their HP when attacked. Heals teammates who receive fatal damage a limited number of times."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Singing Among Clouds Skill (Change) Use during action. Bailu acts at 160%/200%/240%/280% SPD.Immediately restores HP for one designated on-field ally by an amount equal to 16.0%/24.0%/32.0%/40.0% of Bailu's Max HP plus 320/480/640/800. Bailu then heals random single on-field allies 2 time(s). After each healing, HP restored from the next healing is reduced by 15%. Gourdful of Elixir Talent (Change) When entering combat, On-Field allies gain \"Invigoration,\" lasting until the end of the battle. Ally targets with \"Invigoration\" have their Max HP increased by 12%/15%/18%/21% and DMG taken reduced by 12%/15%/18%/21%. After they are hit, their HP is restored for 8.0%/12.0%/16.0%/20.0% of Bailu's Max HP plus 160/240/320/400 HP.When an on-field ally character receives a killing blow, they will not be knocked downDowned StateAn ally will be incapacitated once their HP is reduced to 0.. Bailu immediately heals the ally for 24.0%/36.0%/48.0%/60.0% of Bailu's Max HP plus 480/720/960/1,200 HP. This effect can be triggered 1/1/2/2 time(s) per battle.Bailu has a base \"Combo Rate\" of 15%/20%/30%/40%. Ichor Lines Benediction Talent (New) DMG dealt by the ally squad increases by 15%/20%/25%/30%, and DMG dealt by Bond members additionally increases by 60%/80%/100%/120%. "
+  },
+  {
+    "h": "Robin (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Girls Band; ; Follow-Up ATK"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "160"
+      ],
+      "Name": [
+        "Choral Ode of Harmony"
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "While Robin's Ultimate is active, attacks by allies regenerate her Energy. When her Energy is full, the \"Concerto\" countdown is accelerated."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Pinion's Aria Skill (Change) Gains \"Aria\": Increase DMG dealt by the ally squad by 50%/70%/90%/110%, lasting for 3 turn(s). This duration decreases by 1 at the start of Robin's every turn. Vox Harmonique, Opus Cosmique Ultimate (Change) Robin enters the \"Concerto\" state and makes all teammates (i.e., excluding this unit) immediately take action.While in the \"Concerto\" state, increases all allies' ATK by 18.0%/25.2%/32.4%/39.6% of Robin's ATK plus 160/224/288/352. Moreover, after every attack by ally targets, Robin deals Physical Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. equal to 120%/150%/216%/336% of her ATK for 1 time, with a fixed CRIT Rate for this damage set at 100% and fixed CRIT DMG set at 150%.While in the \"Concerto\" state, Robin is immune to Crowd Control debuffsCrowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis. and cannot enter her turn or take action until the \"Concerto\" state ends.A \"Concerto\" countdown appears in the Action Order. When the countdown's turn begins, Robin exits the \"Concerto\" state and immediately takes action. The countdown has its own fixed SPD of 90.Regenerates 2 Energy for Robin after the ally squad launches an attack. After Robin's Energy reaches its max, each attack from the ally squad will increase the SPD of the \"Concerto\" countdown by 10.0%/15.0%/20.0%/25.0%. Overtone Concerto Talent (New) When entering combat, gains the Skill's \"Aria\" effect. "
+  },
+  {
+    "h": "Yunli (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; Counter"
+      ],
+      "Base DMG Amplification": [
+        "175%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "240",
+        "120"
+      ],
+      "Name": [
+        "Zhuming Craftsman",
+        "Zhuming Craftsman"
+      ],
+      "Type": [
+        "Talent, Ultimate",
+        "Talent, Ultimate"
+      ],
+      "Description": [
+        "Equipment increases Yunli's strength. Follow-Up ATK additionally deals DMG. Counter DMG multiplier increases.",
+        "Allies carrying equipment deal more DMG. Yunli regenerates Energy after an ally attacks or is attacked. Attacking enemies with the Ultimate grants Charge to launch a Counter."
+      ],
+      "Charge": [
+        "3"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Smelt Weapons for Retaliation Talent (New) When equipped with 1/2/3 or more pieces of equipment, Yunli's Follow-Up ATK deals DMG equal to 120%/150%/200% of the original DMG. Earthbind, Etherbreak Ultimate (Change) Consumes 120 Energy. Yunli gains \"Parry\" and Taunts all enemies, lasting until the end of the next ally's or enemy's turn. Increases the CRIT DMG dealt by Yunli's next Counter by 100%. When triggering the Counter effect from Talent, launches the CounterCounterAn effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.Counter is also considered a Follow-Up ATK. \"Intuit: Cull\" instead and removes the \"Parry\" effect. If no Counter is triggered while \"Parry\" is active, Yunli will immediately launch the CounterCounterAn effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.Counter is also considered a Follow-Up ATK. \"Intuit: Slash\" on a random enemy target when \"Parry\" ends.\"Intuit: Slash\": Deals Physical DMG equal to 300%/375%/540%/840% of Yunli's ATK to the target, and deals Physical DMG equal to 150%/187%/270%/420% of Yunli's ATK to adjacent targets.\"Intuit: Cull\": Deals Physical DMG equal to 300%/375%/540%/840% of Yunli's ATK to the target, and deals Physical DMG equal to 150%/187%/270%/420% of Yunli's ATK to adjacent targets. Then, additionally deals 6 instance(s) of DMG, each dealing Physical DMG equal to 100%/125%/180%/280% of Yunli's ATK to one random enemy.When Yunli deals DMG via this ability, it's considered as dealing Ultimate DMG. Off Field[] Ability Type Effect Smelt Weapons for Retaliation Talent (New) When equipped with 1/2/3 or more pieces of equipment, Yunli's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. deals DMG equal to 120%/150%/200% of the original DMG. When other allies in the squad are equipped with 1/2/3 or more pieces of equipment, they deal DMG equal to 105%/110%/120% of the original DMG. Flashforge: Modified Talent (Change) After an ally on-field character is attacked by an enemy target, if Yunli has \"Bladed Retaliation\" stacks, immediately launches a CounterCounterAn effect that automatically triggers when the target is attacked, which unleashes an extra attack on the attacker.Counter is also considered a Follow-Up ATK. against the attacker, dealing Physical DMG equal to 240%/300%/432%/672% of"
+  },
+  {
+    "h": "Sunday (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Trailblaze Silver Rail; ; Combo"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "130",
+        "130"
+      ],
+      "Name": [
+        "Bountiful Bestowal",
+        "Bountiful Bestowal"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "The SPD of \"The Beatified\" increases, and the ally squad's CRIT DMG increases.",
+        "When taking action, makes one on-field unit immediately take action. Regenerates Energy for one on-field unit, making them \"The Beatified.\" Increases the SPD of \"The Beatified\" and the CRIT DMG of the ally squad."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Ode to Caress and Cicatrix Ultimate (Change) Regenerates Energy by 20.0% of Max Energy for one designated ally character, and turns the target and their summon into \"The Beatified.\" \"The Beatified\" have their SPD increased by 20%/26%/32%/38%, and when \"The Beatified\" exists, the ally squad's CRIT DMG increased by an amount equal to 24.0%/30.0%/36.0%/42.0% of Sunday's CRIT DMG plus 12.0%/16.0%/20.0%/24.0%. At the start of each of Sunday's turns, the duration of \"The Beatified\" decreases by 1 turn, lasting for a total of 3 turn(s). And it only takes effect on the most recent target of the Ultimate. When Sunday is knocked down, \"The Beatified\" will also be dispelled. Eternal Benediction Talent (New) Sunday has a base \"Combo Rate\" of 15%/20%/30%/40%. Off Field[] Ability Type Effect Benison of Paper and Rites Skill (Change) Use during action. Sunday acts at 100%/125%/150%/175% SPD.Enables designated on-field ally character and their summon to immediately take action, increases their DMG dealt by 30%/45%/60%/75%, and dispels 1 debuff(s)DebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise. from them. If the target has a summon, then the DMG Boost effect is further boosted by an additional 50%/75%/100%/125%, lasting for 2 turn(s).When Sunday uses this ability on Harmony characters, the immediate action effect cannot be triggered. Ode to Caress and Cicatrix Ultimate (Change) Use at max Energy. Skill regenerates 30 Energy.Regenerates Energy equal to 20.0% of Max Energy for designated on-field ally character. If the regenerated Energy is less than 40, increases the regenerated Energy to 40. Turns the target and their summons into \"The Beatified,\" increasing \"The Beatified\"'s SPD by 20%/26%/32%/38%. While \"The Beatified\" is on the field, the ally squad's CRIT DMG increases by an amount equal to 24.0%/30.0%/36.0%/42.0% of Sunday's CRIT DMG plus 12.0%/16.0%/20.0%/24.0%.At the start of each of Sunday's turns, the duration of \"The Beatified\" state decreases by 1 turn, lasting for a total of 3 turn(s). This only takes effect on the most recent target of the Ultimate. The Sorrowing Body Talent (Change) When using Skill, increases the target's CRIT Rate by 15.0%/20.0%/25.0%/30.0%, lasting for 3 turn(s).Sunday has a base \"Combo Rate\" of 15%/20%/30%/40%. "
+  },
+  {
+    "h": "Firefly (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Stellaron Hunters; ; Break"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "240"
+      ],
+      "Name": [
+        "Like Fyreflies to a Flame, Life Begets Death"
+      ],
+      "Type": [
+        "Ultimate, Talent"
+      ],
+      "Description": [
+        "The higher Firefly's SPD, the higher her base Toughness Reduction. Upon entering battle, she permanently remains in the \"Complete Combustion\" state and gains a new Ultimate that can attack all enemies."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Supernova Overload Ultimate (New) Applies Fire Weakness to all enemies for 2 turns. Restores HP equal to 50% of this unit's Max HP, deals Fire DMG equal to SAM's ATK (0.3 × Break Effect + 300.0%) to all enemies, and additionally converts this attack's Toughness Reduction into a 80%/100%/120%/140% Super Break DMG after the attack. From Death, Comes Life Talent (New) Permanently in the Complete Combustion state. For every 35/30/25/20 SPD SAM has, increases base Toughness Reduction by 1.Basic ATK and Skill additionally regenerate a fixed 10/15 Energy, and Ultimate is replaced with \"Supernova Overload.\" "
+  },
+  {
+    "h": "Mydei (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Beast Garden; ; The Grand Restaurant; ; Counter"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "160"
+      ],
+      "Name": [
+        "Blood-Soaked Mad Lion",
+        "Blood-Soaked Mad Lion"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "DMG Amplification greatly increases with star rating. When using \"Godslayer Be God,\" temporarily gain HP Amplification. The higher the Max HP, the faster Charge is gained when attacked.",
+        "When taking action, uses Skill to attack and accumulates Charge to use \"Godslayer Be God.\" When using \"Godslayer Be God,\" temporarily gains HP Amplification. When on-field allies restore HP, Mydei also restores HP. Increasing the star rating provides more DMG Amplification for this unit and teammates."
+      ],
+      "Charge": [
+        "150"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Master is King Talent (New) This unit's DMG Amplification increases by 15%/30%/45%/60%. When Mydei uses \"Godslayer Be God,\" gains 15%/20%/25%/30% HP Amplification, stackable up to 4 time(s). Intense Vigor Talent (New) At the start of combat, if Mydei's Max HP exceeds 8,000, for every 1000 HP, his Charge ratio from enemy targets' DMG increases by 15%. Up to 50,000 excess HP can be taken into account for this effect. Off Field[] Ability Type Effect Kingslayer Be King Skill (Change) Use when taking action. Mydei takes action at 160%/200%/240%/280% SPD.Consumes HP by an amount equal to 35% of Mydei's current HP. Deals Imaginary DMG equal to 200%/250%/360%/560% of Mydei's Max HP to one enemy and Imaginary DMG equal to 100%/125%/180%/280% of Mydei's Max HP to adjacent targets.If the current HP is not sufficient, using Skill reduces Mydei's current HP to 1. Godslayer Be God Skill (Change) Consumes 150 point(s) of Charge. Deals Imaginary DMG equal to 400%/500%/720%/1,120% of Mydei's Max HP to one enemy and Imaginary DMG equal to 240%/300%/432%//672% of Mydei's Max HP to adjacent targets, and restores HP equal to 70% of Max HP.While this ability is in use, Charge cannot be accumulated. Blood for Blood Talent (Change) Gains 3 Charge for every 1% HP lost, up to 200 Charge. When entering combat, immediately enters the \"Vendetta\" state and action advancesAction AdvanceReduces the target's waiting interval before the next action. by 100%. Whenever on-field allies restore 2,000 HP in total, Mydei heals for an amount equal to 1% of his Max HP. While in the \"Vendetta\" state, his Max HP increases by 50% of his current Max HP, and CRIT Rate increases by 48%.While in the \"Vendetta\" state, Mydei immediately gains an extra turnExtra TurnGain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used. and automatically uses \"Godslayer Be God\" when Charge reaches 150. Master is King Talent (New) Increases the on-field Slot 1's DMG Amplification by 15%/30%/45%/60%. When the \"Counter\" Bond is active, instead increases \"Counter King\" DMG Amplification by 15%/30%/45%/60%.Increases Mydei's DMG Amplification by 15%/30%/45%/60%. When using \"Godslayer Be God,\" gains 15%/20%/25%/30% HP Amplification, stackable up to 4 time(s). "
+  },
+  {
+    "h": "The Herta (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; AoE ATK"
+      ],
+      "Base DMG Amplification": [
+        "150%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "220"
+      ],
+      "Name": [
+        "The Ultimate Answer to the Universe"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "Increases the initial and max stacks of \"Interpretation\" and additionally inflicts Vulnerability on enemies. The higher the number of stacks, the higher the Enhanced Skill DMG and DMG taken by enemies."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Friend of the Genius Society Talent (New) When calculating characters following the Path of Erudition, \"AoE ATK\" characters are also considered to be on the Path of Erudition. Hand Them Over Talent (New) When enemy targets enter combat, The Herta inflicts 42 stacks of \"Interpretation\" on them. When the Enhanced Skill's primary target has \"Interpretation,\" the multiplier for the DMG dealt increases, with each stack granting an increase of 4.0%/5.0%/7.2%/11.2%/2.0%/2.5%/3.6%/5.6% on the primary target/other targets respectively. If 2 or more characters follow the Path of Erudition in the team, each stack grants an additional increase of 4.0%/5.0%/7.2%/11.2%/2.0%/2.5%/3.6%/5.6% on the primary target/other targets respectively. For every 42 stack(s) of \"Interpretation\" the enemy target has, the DMG they receive increases by 3%/4%/5%/6%. \"Interpretation\" can stack up to 999 time. [sic] After using the Enhanced Skill, additionally inflicts 10 stack(s) of \"Interpretation\" on them. After the enemy target leaves the field or gets defeated by any unit, \"Interpretation\" will be transferred, prioritizing the transfer to Elite-level targets and above. "
+  },
+  {
+    "h": "Robin • Summeretto (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Astropolis Merchant Guild; ; Summon; ; Energy"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "140",
+        "140"
+      ],
+      "Name": [
+        "Midsummer Soundwaves",
+        "Midsummer Soundwaves"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Ultimate, Talent, Memosprite Skill, Memosprite Talent"
+      ],
+      "Description": [
+        "The more members the ally squad has, the higher the squad's CRIT DMG.",
+        "Summons a memosprite to attack the enemy. When Energy is full, uses the Ultimate to advance the target's action and regenerate Energy. When all Summer Songbirds members have appeared, enters the \"Fever\" state and provides various buffs to allies."
+      ],
+      "Charge": [
+        "12"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Wings Heed No Borders Talent (Change) Memosprite \"Summer Songbirds\" has an initial Max HP equal to 70% of Robin • Summeretto's Max HP and an initial SPD equal to 180% of Robin • Summeretto's SPD. When an ally target uses an attack, or when they provide healing or Shield for the first time in any target's turn, Robin • Summeretto gains Vibes by 1 point, capped at 50. While \"Summer Songbirds\" Bessie is on the field, if Robin • Summeretto's Vibes is 6 or higher, immediately summons \"Summer Songbirds\" Drummie, and if Vibes is 12 or higher, immediately summons \"Summer Songbirds\" Paddie. When all \"Summer Songbirds\" take the stage, dispels all Crowd Control debuffsCrowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis. inflicted upon Robin • Summeretto and the \"Summer Songbirds\", starts the \"Fever\" state, and deploys a Zone. When the ally squad deals DMG within the Zone, they ignore a percentage of enemy targets' DEF equal to (5.0%/6.0%/7.0%/8.0% + Vibes × 0.15%/0.20%/0.25%/0.30%), with Bond members gaining double the effect.While in the \"Fever\" state, Robin • Summeretto and the \"Summer Songbirds\" are immune to Crowd Control debuffsCrowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.. Robin • Summeretto will not enter her turn until the \"Fever\" state ends.For each target in the ally squad, the ally squad's CRIT DMG increases by 2%/4%/6%/8%. Improvisation! Talent (New) The bonus from the Trace \"Deviated Chords\" will now directly take effect on the ally squad, and the effect increases with the star rating: If an ally squad target's ATK is higher than Robin • Summeretto's, increases that target's ATK by an amount equal to (4%/6%/8%/10% + Vibes × 0.10%/0.15%/0.20%/0.25%) of Robin • Summeretto's Max HP, with up to 10,000 Max HP taken into account. Otherwise, increases that target's CRIT DMG by (12%/16%/20%/30% + Vibes × 0.4%/0.6%/0.8%/1.0%). Bond members gain double the effect. Come On! In Unison! Summon (New) Takes effect only when the \"Summon\" Bond is active: For every 1 summon on the ally squad, increases the CRIT DMG of the ally squad by 4% × . Off Field[] Ability Type Effect Summer Strums the Soul Skill (Change) Use during action. Robin • Summeretto acts at 160%/200%"
+  },
+  {
+    "h": "Welt (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Trailblaze Silver Rail; ; AoE ATK"
+      ],
+      "Base DMG Amplification": [
+        "150%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "120",
+        "120"
+      ],
+      "Name": [
+        "Gravitational Black Hole",
+        "Gravitational Black Hole"
+      ],
+      "Type": [
+        "Skill, Ultimate, Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "The Skill attacks all enemies and has a chance to Slow them. When attacking Slowed enemies, deals Additional DMG to all enemies in a Slowed state.",
+        "When taking action, using Skill attacks all enemies and has a chance to Slow them. When attacking Slowed enemies, deals Additional DMG to all enemies in a Slowed state."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Edge of the Void Skill (Change) Deals Imaginary DMG equal to 72%/90%/129%/201% of Welt's ATK to all enemies, and additionally deals 4 instances of DMG, with each instance dealing Imaginary DMG equal to 72%/90%/129%/201% of Welt's ATK to one random enemy. On hit, there is a 75% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to reduce the hit enemy target's SPD by 10%, lasting for 2 turn(s). Synthetic Black Hole Ultimate (Change) Deals Imaginary DMG equal to 150%/187%/270%/420% of Welt's ATK to all enemies. Has a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to Imprison hit enemy targets for 1 turn.While Imprisoned, enemy targets have their actions delayedDelay ActionIncreases the target's waiting interval before the next action. by 12.0% and their SPD reduced by 10%. After using his Ultimate, inflicts the \"Weightless\" state on all enemies. When targets in the \"Weightless\" state get attacked, their actions are delayedDelay ActionIncreases the target's waiting interval before the next action. by 4.0%. This effect can trigger up to 8 time(s) per target per turn. \"Weightless\" lasts for 2 turn(s). Time Distortion Talent (Change) Enemy targets in the \"Weightless\" state have their DEF reduced by 32%/40%/48%/56% and their SPD reduced by 5%. When Welt hits an enemy target that is already Slowed, he further deals 1 instance of Imaginary Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. equal to 100%/125%/180%/280% of his ATK to all Slowed enemy targets. Off Field[] Ability Type Effect Edge of the Void Skill (Change) Use during action. Welt acts at 160%/200%/240%/280% SPD.Deals Imaginary DMG equal to 100%/125%/180%/280% of Welt's ATK to all enemies, and additionally deals 4 instances of DMG, with each instance dealing Imaginary DMG equal to 100%/125%/180%/280% of Welt's ATK to one random enemy. When using Skill, additionally deals 1 instance of Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. equal to 120% of the Skill's DMG multiplier to the enemy target. On hit, there is a 65% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final prob"
+  },
+  {
+    "h": "Hysilens (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Beast Garden; ; DoT"
+      ],
+      "Base DMG Amplification": [
+        "125%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "110",
+        "110"
+      ],
+      "Name": [
+        "Endless Feast",
+        "Endless Feast"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "After using Ultimate, the DMG multiplier of the Zone's Physical DoT effect permanently increases. Regenerates Energy every time this Physical DMG effect is triggered.",
+        "When taking action, uses Skill to attack enemies. Can use Ultimate to immediately deal DoT and activate a Zone. After each use, the Zone's Physical DoT effect multiplier permanently increases, and regenerates Energy when triggered."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit Antimatter Legion",
+    "abilities": "On Field[] Ability Type Effect Sirenic Serenade Talent (Change) When the ally squad attacks, there is a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. for Hysilens to inflict the hit enemy target with one of the following states: Wind Shear/Bleed/Burn/Shock. Priority is given to inflicting a different state.While in the Wind Shear/Burn/Shock state, at the start of each turn, the enemy target takes Wind/Fire/Lightning DoT equal to 25.0% of Hysilens's ATK, lasting for 2 turn(s).While in the Bleed state, at the start of each turn, the enemy target takes Physical DoT equal to 20.0% of their Max HP, up to 25.0% of Hysilens's ATK, lasting for 2 turn(s). Canorous Coastal Return Talent (New) After Hysilens uses her Ultimate, the multiplier of the Zone's Physical DoT effect permanently increases by 4.0%/8.0%/12.0%/16.0%. Each time the Zone's Physical DoT effect is triggered, Hysilens regenerates 1.0 Energy. Off Field[] Ability Type Effect Overtone Hum: Chorus After Dark Tides Skill (Change) Use during action. Hysilens acts at 160%/200%/240%/280% SPD.Has a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to increase the DMG received by all enemies by 15%/20%/25%/30%, lasting for 3 turn(s). At the same time, deals Physical DMG equal to 180%/225%/324%/504% of Hysilens's ATK to all enemies. Maelstorm Rhapsody Ultimate (Change) Use at max Energy. Skill gains 30 Energy.Hysilens deploys a Zone that reduces enemy targets' ATK by 15.0% and DEF by 25.0%, and deals Physical DMG equal to 250%/312%/450%/700% of Hysilens's ATK to all enemies. If the enemy target is in a DoT state, all the DoTs they currently take will instantly deal DMG equal to 150%/180%/210%/240% of the original DMG. At the same time, recovers 1 Skill Points for allies.For every 1 instance of DoT taken by an enemy target within the Zone, Hysilens deals Physical DoT equal to 80.0%/100.0%/144.0%/224.0% of her ATK to them. This damage triggers at the start of each turn or after a single attack by the ally squad, up to 8 time(s). This DMG cannot repeatedly trigger this effect.The Zone lasts for 3 turn(s) and this duration decreases by 1 at the start of this unit's every turn. Sirenic Serenade Talent (Change) When the ally squad attacks, there is a 100% base c"
+  },
+  {
+    "h": "Evanescia (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "2"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Participant ID": [
+        "146"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Energy"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "480",
+        "480"
+      ],
+      "Name": [
+        "Phantasmoon Arbitrator",
+        "Phantasmoon Arbitrator"
+      ],
+      "Type": [
+        "Talent",
+        "Skill, Ultimate, Talent, Elation Skill, Innate Trace"
+      ],
+      "Description": [
+        "Evanescia gains different buffs based on the rules of \"Phantasmoon Games.\" When using an Ultimate, permanently increases DMG Amplification.",
+        "Evanescia gains different buffs based on the rules of \"Phantasmoon Games.\" When an ally gains \"Certified Banger,\" Evanescia gains \"Certified Banger\" and Energy. When using an Ultimate, permanently increases DMG Amplification."
+      ],
+      "Charge": [
+        "240"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Youth: Halcyon Evermore Talent (Change) Evanescia gains Elation equal to 20% of her CRIT DMG. When Evanescia gains Energy, she simultaneously gains an equal amount of \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently..\" When Evanescia gains \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently.,\" she simultaneously gains an equal amount of Energy. The \"Certified BangerCertified BangerCharacters participating in the Aha Instant gain the \"Certified Banger\" state. And the Punchline points from the current Aha Instant are taken into account for this state, lasting for 2 turns. Ability effects and Elation DMG produced by the \"Certified Banger\" state are calculated based on the Punchline points taken into account.Punchline points taken into account for multiple \"Certified Banger\" states are combined for the calculation.The duration of each \"Certified Banger\" state is tracked independently.\" gained through this method in a single instance cannot exceed 100 points.After accumulating 240 Energy, she consumes 240 of the accumulated amount. \"Master Fox\" launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., dealing Physical DMG equal to 100%/125%/180%/280% of Evanescia's ATK to all enemies and regenerating 10 Energy for Evanescia. Each instance of Energy regeneration can accumulate up to 240 Energy. When Evanescia possesses \"Certified BangerCertified BangerCharacters participating in the A"
+  },
+  {
+    "h": "Jing Yuan (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; High-Cloud Quintet; ; Summon"
+      ],
+      "Base DMG Amplification": [
+        "75%"
+      ],
+      "Eidolon DMG Amplification": [
+        "10%"
+      ],
+      "Energy": [
+        "130",
+        "130"
+      ],
+      "Name": [
+        "Thousandfold Strike",
+        "Thousandfold Strike"
+      ],
+      "Type": [
+        "Talent",
+        "Talent, Skill, Ultimate"
+      ],
+      "Description": [
+        "Skill, Ultimate, and ally summons' actions additionally increase \"Lightning-Lord\"'s Hits Per Action. When \"Lightning-Lord\" takes action, advances Jing Yuan's action.",
+        "Increases \"Lightning-Lord's\" stack limit and stacking speed. It advances Jing Yuan's action when taking action."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Prana Extirpated Talent (Change) When entering combat, summons \"Lightning-Lord.\" \"Lightning-Lord\" initially has 120/180/240/300 SPD and 3 Hits Per Action. When taking action, launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., with each hit dealing Lightning DMG equal to 120%/150%/216%/270% of Jing Yuan's ATK to one random enemy, and dealing Lightning DMG equal to 50% of the DMG dealt to the primary target to adjacent targets.\"Lightning-Lord\" can accumulate up to a max of 30 Hits Per Action. For each 1 additional Hit Per Action, \"Lightning-Lord\"'s SPD increases by 20. After \"Lightning-Lord\"'s action ends, its SPD and Hits Per Action return to their initial values.When Jing Yuan is knocked downDowned StateAn ally will be incapacitated once their HP is reduced to 0., \"Lightning-Lord\" will disappear.When Jing Yuan is unable to take action, \"Lightning-Lord\" is also unable to take action. Divine Resonance Talent (New) Jing Yuan is immune to Crowd Control debuffsCrowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.. After using his Skill or Ultimate, \"Lightning-Lord\" gains additional Hits Per Action for the next turn by 2/3. After Lightning-Lord takes action, advances Jing Yuan's action by 50% and recovers 1 Skill Point(s). Battalion of Summons Summon (New) When an ally squad's summon other than \"Lightning-Lord\" takes action, additionally increases \"Lightning-Lord\"'s Hits Per Action for the next turn by 1.DMG dealt by the ally squad's summons increases by (20%/30%/40%/50% + 20% × ). Off Field[] Ability Type Effect Prana Extirpated Talent (Change) When entering combat, summons \"Lightning-Lord.\" \"Lightning-Lord\" initially has 120/180/240/300 SPD and 3 Hits Per Action. When taking action, launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., with each hit dealing Lightning DMG equal to 200%/250%/360%/560% of Jing Yuan's ATK to a random single enemy, and dealing Lightning DMG equal to 50% of the DMG dealt to the primary target to adjacent targets.\"Lightning-Lord\" can accumulate up to a max of 30 Hits Per Action, and for each 1 additional Hit Per Action, \"Lightning-Lord\"'s SPD increases by 20. If \"Lightning-Lord\"'s Hits Per Ac"
+  },
+  {
+    "h": "Topaz & Numby (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Astropolis Merchant Guild; ; Follow-Up ATK"
+      ],
+      "Base DMG Amplification": [
+        "150%"
+      ],
+      "Eidolon DMG Amplification": [
+        "10%"
+      ],
+      "Energy": [
+        "130"
+      ],
+      "Name": [
+        "Debt Collection",
+        "Debt Collection"
+      ],
+      "Type": [
+        "Ultimate, Talent",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "Ultimate enhances Numby, allowing them to attack adjacent targets. \"Proof of Debt\" increases DMG taken by the enemy.",
+        "When taking action, uses Skill to attack an enemy and adjacent targets. At the start of combat, summons Numby. When Numby takes action, additionally launches a Follow-Up ATK. \"Proof of Debt\" increases DMG taken by enemies."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit Antimatter Legion",
+    "abilities": "On Field[] Ability Type Effect Turn a Profit! Ultimate (Change) Numby enters the \"Windfall Bonanza!\" state. Its DMG multiplier increases by 150%/187%/270%/420% and CRIT DMG increases by 25%. Its attacks also deal Fire DMG equal to 37%/46%/67%/105% of Topaz's ATK to adjacent targets. When enemy targets inflicted with \"Proof of Debt\" are hit by an ally's Basic ATK, Skill, or Ultimate, Numby's action is advanced by 50%. Numby exits the \"Windfall Bonanza!\" state after using 2 attack(s). Trotter Market!? Talent (Change) At the start of battle, summons Numby. Numby initially has 80 SPD. When taking action, Numby launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. on one enemy target inflicted with \"Proof of Debt,\" dealing Fire DMG equal to 150%/187%/270%/420% of Topaz's ATK.When enemy targets inflicted with \"Proof of Debt\" take an ally's Follow-Up ATK, Numby's action advances by 50%. The action advance effect cannot be triggered during Numby's own turn.When Topaz is downedDowned StateAn ally will be incapacitated once their HP is reduced to 0., Numby disappears.DMG received by enemy targets inflicted with \"Proof of Debt\" increases by 20%/30%/40%/50%. Off Field[] Ability Type Effect Difficulty Paying? Skill (Change) Use during action. Topaz and Numby acts at 160%/200%/240%/280% SPD.Inflicts one designated enemy target with the \"Proof of Debt\" state, increasing the Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. DMG it receives by 50%. \"Proof of Debt\" only takes effect on the most recent target it is applied to. If there are no enemy targets inflicted with \"Proof of Debt\" on the field when the ally squad's member's turn starts or when they take action, Topaz will inflict a random enemy target with \"Proof of Debt.\"Numby deals Fire DMG equal to 240%/300%/432%/672% of Topaz's ATK to this target, and Fire DMG equal to 160%/200%/288%/448% of Topaz's ATK to adjacent targets. Using this Skill to deal DMG is considered as launching a Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met.. Trotter Market!? Talent (Change) At the start of battle, summons Numby. Numby initially has 120/180/240/300 SPD. When taking action, Numby launches Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered"
+  },
+  {
+    "h": "Lingsha (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Heal, Support"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; AoE ATK; ; Heal"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "110",
+        "110"
+      ],
+      "Name": [
+        "Fuyuan Heals, Flame Mends",
+        "Fuyuan Heals, Flame Mends"
+      ],
+      "Type": [
+        "Ultimate, Talent",
+        "Skill, Ultimate, Talent"
+      ],
+      "Description": [
+        "When entering combat, summons \"Fuyuan,\" which can automatically heal allies with low HP. Ultimate inflicts Vulnerability on enemies.",
+        "When entering combat, summons \"Fuyuan\", which can automatically heal allies with low HP. When Lingsha takes action, she attacks enemies and advances \"Fuyuan\"'s action. Her Ultimate inflicts Vulnerability on all enemies."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Dripping Mistscape Ultimate (Change) Inflicts \"Befog\" on all enemies. While in \"Befog,\" DMG taken by targets increases by 20%/25%/30%/35%, lasting for 2 turn(s).Deals Fire DMG equal to 150%/187%/270%/420% of Lingsha's ATK to all enemies, and at the same time restores HP equal to 12.0%/18.0%/24.0%/30.0% of Lingsha's ATK plus 360/540/720/900 for on-field allies. Fuyuan immediately launches its Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against enemies. Mistdance Manifest Talent (Change) When entering combat, summons \"Fuyuan,\" with an initial SPD of 90/150/210/270.When taking action, \"Fuyuan\" launches a Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., dealing Fire DMG equal to 75%/93%/135%/210% of Lingsha's ATK to all enemies. Additionally deals Fire DMG equal to 75%/93%/135%/210% of Lingsha's ATK to one random enemy, and this DMG prioritizes targets that have both Toughness greater than 0 and Fire Weakness. Dispels 1 debuff(s)DebuffAll status effects that provide negative combat debuffs, can be dispelled unless stated otherwise. from on-field allies and restores HP equal to 12.0%/18.0%/24.0%/30.0% of Lingsha's ATK plus 360/540/720/900. Fuyuan's Ward Talent (New) After an enemy target attacks, if any on-field ally character's current HP percentage is lower than 50%, \"Fuyuan\" immediately launches its Talent's Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met. against enemies. This effect can be triggered up to 1 time(s) per turn. Off Field[] Ability Type Effect Smoke and Splendor Skill (Change) Use during action. Lingsha acts at 160%/200%/240%/280% SPD.Deals Fire DMG equal to 110%/137%/198%/308% of Lingsha's ATK to all enemies and at the same time, restores HP equal to 14.0%/21.0%/28.0%/35.0% of Lingsha's ATK plus 420/630/840/1,050 for on-field allies. \"Fuyuan\"'s action advancesAction AdvanceReduces the target's waiting interval before the next action. by 20%. Dripping Mistscape Ultimate (Change) Use at max Energy. Skill regenerates 30 Energy. After \"Fuyuan\" attacks, regenerates 10 Energy.Inflicts \"Befog\" on all enemies. While in \"Befog,\" DMG taken by targets increases by 20%/25%/30%/35%, lasting for 2 turn(s).Deals Fire DMG equal to 200%/250%/360%/560% of Lingsha's AT"
+  },
+  {
+    "h": "Guinaifen (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support, DPS"
+      ],
+      "Bond": [
+        "; Xianzhou Fleet; ; DoT"
+      ],
+      "Base DMG Amplification": [
+        "400%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "120"
+      ],
+      "Name": [
+        "Full House",
+        "Full House"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Skill, Talent"
+      ],
+      "Description": [
+        "The Skill deals multiple instances of DMG to a target and adjacent enemies. After attacking, it has a chance to inflict a stackable Burn and increase squad ATK.",
+        "Using Skill when taking actions, the Skill additionally deals multiple instances of DMG. After attacking, inflicts a stackable Burn on the enemy and increases the ally squad's ATK."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Blazing Welcome Skill (Change) Deals Fire DMG equal to 160%/200%/288%/448% of Guinaifen's ATK to one designated enemy, and Fire DMG equal to 80%/100%/144%/224% of Guinaifen's ATK to adjacent targets. Additionally deals 3/4/5/6 instance(s) of DMG, with each instance dealing Fire DMG equal to 40%/50%/72%/112% of Guinaifen's ATK to one random enemy and Fire DMG equal to 20%/25%/36%/56% of Guinaifen's ATK to adjacent targets. Flamethrower Brand Talent (New) After Guinaifen attacks, there is a 120% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to inflict the \"Branded by Fire\" state on the target receiving DMG. While in the \"Branded by Fire\" state, the enemy target takes Fire DoT equal to 320%/400%/576%/896% of Guinaifen's ATK at the start of each turn, lasting for 3 turn(s) and stackable up to 5 time(s). The ally squad's ATK increases by 40%/60%/90%/120%. Off Field[] Ability Type Effect Blazing Welcome Skill (Change) Use during action. Guinaifen acts at 160%/200%/240%/280% SPD.Deals Fire DMG equal to 240%/300%/432%/672% of Guinaifen's ATK to one designated enemy, and Fire DMG equal to 120%/150%/216%/336% of Guinaifen's ATK to adjacent targets. Additionally deals 3/4/5/6 instance(s) of DMG, with each instance dealing Fire DMG equal to 120%/150%/216%/336% of Guinaifen's ATK to one random enemy and Fire DMG equal to 60%/75%/108%/168% of Guinaifen's ATK to adjacent targets. PatrAeon Benefits Talent (Change) When Guinaifen is on the field, there is a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. of applying \"Firekiss\" to an enemy after their Burn status causes DMG. While inflicted with \"Firekiss,\" the DMG received by the enemy target increases by 7.0%/8.0%/9.0%/10.0%, lasting for 3 turn(s) and can stack up to 3 time(s). Flamethrower Brand Talent (New) After Guinaifen attacks, there is a 120% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to inflict the \"Branded by Fire\" state on the target receiving DMG. While in the \"Branded by Fire\" state, the enemy target takes Fire DoT equal to 480%/600%/864%/1,344% of Guinaifen's ATK at the start of each turn, lasting f"
+  },
+  {
+    "h": "Black Swan (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Intertwined Dreamscapes; ; DoT"
+      ],
+      "Base DMG Amplification": [
+        "100%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Charge": [
+        "5"
+      ],
+      "Name": [
+        "Arcana Surge"
+      ],
+      "Type": [
+        "Skill, Talent"
+      ],
+      "Description": [
+        "When taking action, uses Skill to lower enemy DEF, and can accumulate Charge to launch a Follow-Up ATK against the enemy, greatly increasing \"Arcana\" stacks."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Decadence, False Twilight Skill (Change) Use during action. Black Swan acts at 160%/200%/240%/280% Speed.Deals Wind DMG equal to 100%/125%/180%/280% of Black Swan's ATK to one designated enemy target and adjacent targets. At the same time, there is a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. of reducing the DEF of the enemy target and the adjacent targets by 16.0%/20.0%/24.0%/28.0%, lasting for 3 turn(s). Foretold Prophecy Fulfilled Talent (New) After using Skill, gains 1 point of \"Recollection.\" When having 5 points, immediately consumes 5 points of \"Recollection\" to use a Follow-Up ATKFollow-Up ATKUnleashes an extra attack on the target. This effect is triggered automatically when requirements are met., dealing Wind DMG equal to 200%/250%/360%/560% of Black Swan's ATK to all enemy targets, inflicting all enemy targets with \"ArcanaArcana\"Arcana\" is a debuff that deals DMG over time. This debuff cannot be dispelled.While in the \"Arcana\" state, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.The infliction of \"Arcana\" ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES.\" stacks equal to 30%/35%/40%/45% of their current \"ArcanaArcana\"Arcana\" is a debuff that deals DMG over time. This debuff cannot be dispelled.While in the \"Arcana\" state, the unit is also considered to be in the Wind Shear state and takes Wind DoT at the start of each turn.The infliction of \"Arcana\" ignores the target's Wind Shear RES, Bleed RES, Burn RES, and Shock RES.\" stacks, and immediately causing the Wind Shear DoT states currently applied to the targets to produce DMG equal to 100%/120%/140%/160% of their original DMG.At the start of an enemy target's turn, if they take DoT, Black Swan has a 50%/60%/70%/80% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to gain 1 point of \"Recollection.\" Loom of Fate's Caprice Talent (Change) Every time an enemy target receives 1 instance of DoT, there is a 50% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. for it to be inflicted with 1 stack of \"ArcanaArcana\"Arcana\" is a deb"
+  },
+  {
+    "h": "Boothill (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; Break"
+      ],
+      "Base DMG Amplification": [
+        "75%"
+      ],
+      "Eidolon DMG Amplification": [
+        "5%"
+      ],
+      "Energy": [
+        "115"
+      ],
+      "Name": [
+        "Leading Advantage"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "\"Pocket Trickshot\" stacks can be permanently retained across battles, and the maximum stack limit is greatly increased. Furthermore, each stack additionally increases the ally squad's Break Effect."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Five Peas in a Pod Talent (Change) The max stackable count of \"Pocket Trickshot\" increases to 99, and each stack of \"Pocket Trickshot\" increases the ally squad's Break Effect by 5%/7%/9%/11%. Boothill's Enhanced Basic ATK's Toughness Reduction increases by 150%.If the target is Weakness BrokenWeakness Break StateWhen enemy targets' Toughness is reduced to 0, they will enter the Weakness Break State, which delays their actions. while the Enhanced Basic ATK is being used, Boothill deals Break DMGBreak DMGBreak DMG increases with higher Break Effect, higher target max Toughness, and higher character levels.Break DMG cannot CRIT Hit and is not affected by DMG Boost effects. to this target equal to 170%/212%/306%/476% of Physical Break DMG. The max Toughness taken into account for this DMG cannot exceed 16/20/24/28 times the base Toughness Reduction of the Basic ATK \"Skullcrush Spurs.\"After winning the battle, Boothill can retain \"Pocket Trickshot\" for the next battle. "
+  },
+  {
+    "h": "Fugue (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Galactic Voyager; ; Break"
+      ],
+      "Base DMG Amplification": [
+        "75%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "130"
+      ],
+      "Name": [
+        "Fire in the Pages",
+        "Fire in the Pages"
+      ],
+      "Type": [
+        "Skill, Talent",
+        "Skill, Basic ATK, Talent"
+      ],
+      "Description": [
+        "Enemies receive more Break DMG and are easier to Break after entering the Weakness Broken state.",
+        "Allows the ally squad to Reduce Toughness regardless of Weakness Type, making enemies easier to Break after they enter the Weakness Broken state. When taking action, uses Enhanced Basic ATK to attack enemies."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Virtue Beckons Bliss Skill (Change) Grants one designated ally \"Foxian Prayer.\" Enters the \"Torrid Scorch\" state, lasting for 3 turn(s). The duration decreases by 1 at the start of Fugue's every turn. \"Foxian Prayer\" only takes effect on the most recent target of Fugue's Skill.The ally target with \"Foxian Prayer\" increases their Break Effect by 30% and can also reduce Toughness even when attacking enemies that don't have the corresponding Weakness Type, with the effect equivalent to 50% of the original Toughness Reduction value. This cannot stack with other Toughness Reduction effects that also ignore Weakness Type.While in the \"Torrid Scorch\" state, Fugue enhances her Basic ATK. Every time an ally target with \"Foxian Prayer\" attacks, Fugue has a 100% base chanceBase ChanceThe base chance of applying debuffs to targets hit. The final probability is affected by the attacker's Effect Hit Rate and enemy targets' Effect RES. to reduce the attacked enemy target's DEF by 18%, lasting for 2 turn(s). Fortune Follows Where Virtue Spreads Talent (Change) While Fugue is on the field, enemy targets will get additionally afflicted with \"Cloudflame Luster\" equal to 40% of their Max Toughness. When the initial Toughness is reduced to 0, \"Cloudflame Luster\" can continue to be reduced. When \"Cloudflame Luster\" is reduced to 0, the enemy will receive Weakness Break DMG again. While Fugue is on the field and after allies attack Weakness Broken enemy targets, the Toughness Reduction of this attack is converted into 1 instance of 100% Super Break DMG. When the \"Break\" Bond is active, the initial ratio of \"Cloudflame Luster\" generated will be synchronized with the lowest \"Multi-Toughness Bar\" ratio on the field. Additionally, the initial ratio of all \"Cloudflame Luster\" and \"Multi-Toughness Bar\" generated is reduced by 8%/10%/12%/14%. When \"Cloudflame Luster\" or the \"Multi-Toughness Bar\" is reduced to 0, the Break DMG taken by the enemy target increases by 4%/6%/8%/10%, stackable up to 4 time(s). Off Field[] Ability Type Effect Virtue Beckons Bliss Skill (Change) Use at the start of combat.This ability is automatically used after entering combat. Grants \"Foxian Prayer\" to ally squad and causes this unit to enter the \"Torrid Scorch\" state. Ally targets with \"Foxian Prayer\" increase their Break Effect by 30%/50%/70%/90% and can also reduce Toughness even when attacking enemies that don't have the corresponding Weakness Type, with the effect equivale"
+  },
+  {
+    "h": "March 7th (The Hunt) (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Support, DPS"
+      ],
+      "Bond": [
+        "; Trailblaze Silver Rail; ; Follow-Up ATK"
+      ],
+      "Base DMG Amplification": [
+        "125%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Name": [
+        "Learn From A Master"
+      ],
+      "Type": [
+        "Skill, Basic ATK"
+      ],
+      "Description": [
+        "Uses Enhanced Basic ATK when taking action. After entering combat, makes one on-field ally \"Shifu,\" providing them with buffs based on March 7th's Off-Field Strength. After Combat, permanently enhances this unit based on \"Shifu\"'s On-Field Strength."
+      ]
+    },
+    "equip": "Antimatter Legion",
+    "abilities": " Ability Type Effect Master, It's Tea Time! Skill (Change) Use at the start of combat.This ability is automatically used after entering combat. Causes a designated on-field ally character to become \"Shifu,\" and \"Shifu\"'s SPD increases by 10.0%/15.0%/20.0%/25.0%, DMG Amplification increases by 10%/15%/20%/25%, and \"Shifu\" gains On-Field Strength equal to 40%/50%/60%/70& of March 7th's Off-Field Strength. When dealing 1 hit of Enhanced Basic ATK DMG, deals Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. of \"Shifu's\" Type equal to 200%/250%/360%/560% of March 7th's ATK. Toughness Reduction for this instance of Enhanced Basic ATK increases by 100%.March 7th can reduce the Toughness of enemy targets with Weakness of \"Shifu's\" Type. When Weakness is Broken, triggers the Imaginary Weakness Break effect.After combat, March 7th permanently increases her Off-Field Strength by an amount equal to 8% of \"Shifu's\" On-Field Strength. This increase takes effect after entering combat. Brows Be Smitten, Heart Be Bitten Basic ATK (Change) Use during action. March 7th acts at 160%/200%/240%/280% SPD.This attack deals DMG 3 time(s) initially. Each hit deals Imaginary DMG equal to 120%/150%/216%/336% of March 7th's ATK to one designated enemy. After dealing the final hit, there is a 60% fixed chanceFixed ChanceFixed chance will not be affected by any factor. to deal 1 extra hit, up to 3 extra hits. Increases \"Shifu\"'s CRIT DMG by 60%, and Break Effect by 36%, lasting for 2 turn(s). "
+  },
+  {
+    "h": "Evernight (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS, Support"
+      ],
+      "Bond": [
+        "; Beast Garden; ; Intertwined Dreamscapes; ; Summon"
+      ],
+      "Base DMG Amplification": [
+        "25%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "240"
+      ],
+      "Name": [
+        "Evernight of Memory's Sea",
+        "Evernight of Memory's Sea"
+      ],
+      "Type": [
+        "Talent",
+        "Talent, Memosprite Skill"
+      ],
+      "Description": [
+        "While in the \"Darkest Riddle\" state, increases DMG taken by all enemies.",
+        "Summons a memosprite. When taking action, it attacks enemies and consumes HP to heal on-field allies. After taking action multiple times, it immediately unleashes an Enhanced ATK against all enemies and increases the DMG they receive."
+      ],
+      "Charge": [
+        "24"
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit",
+    "abilities": "On Field[] Ability Type Effect Night Falls, Voices Slumber Talent (New) When Evernight is in the \"Darkest Riddle\" state, DMG received by all enemy targets additionally increases by 10%/20%/30%/40%. Shadowwoven Memories Summon (New) Takes effect only when the \"Summon\" Bond is active: After the summons of other characters in the ally squad take action, Evernight additionally gains (1/2/3/4 + 1 × ) \"Memoria.\" For every 24 \"Memoria\" gained, restores HP for all on-field allies equal to 6%/8%/10%/12% of Evey's Max HP. Off Field[] Ability Type Effect With Me, This Night Talent (Change) When entering combat, summons memospriteSummon MemospriteSummon the memosprite to the field. If the memosprite is already on the field, dispels all Crowd Control debuffs the memosprite is afflicted with. Evey, who initially has 160%/200%/240%/280% of Evernight's SPD, and Max HP equal to 50% of Evernight's. When entering combat, memosprite Evey and Evernight start with 100% of their Max HP and gain 35% CRIT Rate. At the end of the memosprite Evey's turn, consumes this unit's and Evernight's HP equal to 50% of their Max HP to restore HP to on-field allies equal to 80%/120%/160%/200% of the consumed HP, and Evernight is granted 8 \"Memoria.\" When Evernight has 24 or more \"Memoria,\" immediately grants memosprite Evey an extra turnExtra TurnGain 1 extra turn that won't expend your remaining turns when taking action. During this extra turn, no Ultimate can be used. and uses \"Dream, Dissolving, as Dew.\" CRIT DMG dealt by the ally squad memosprites increases by50%. [sic] Remembrance, Whirling, Like Rain Memosprite Skill (Change) Use when memosprite takes action.Deals Ice DMG equal to 50%/62%/90%/112% of Evey's Max HP to one enemy target. For every 4 point(s) of \"Memoria\" Evernight currently has, further deals Ice DMG equal to 10.0%/12.5%/18.0%/22.5% of Evey's Max HP. Dream, Dissolving, as Dew Memosprite Skill (Change) Consumes all \"Memoria\" to launch an attack. For each point of \"Memoria\" consumed, deals Ice DMG equal to 12.0%/15.0%/21.6%/27.0% of Evey's Max HP to the primary target, and Ice DMG equal to 6.0%/7.5%/10.8%/13.5% of Evey's Max HP to other enemy targets. After use, Evernight's and Evey's HP are restored to Max HP. Moreover, Evernight will remain in the \"Darkest Riddle\" state throughout this combat, during which the DMG received by all enemies increases by 10%/20%/30%/40%, and the DMG dealt by both Evernight and Evey increases by 60%/80%/100%/120%. Shadowwoven Memories Summon (Ne"
+  },
+  {
+    "h": "Anaxa (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Bond": [
+        "; Beast Garden; ; Combo"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "140"
+      ],
+      "Name": [
+        "The Great Performer"
+      ],
+      "Type": [
+        "Talent"
+      ],
+      "Description": [
+        "When Anaxa uses Skill, permanently accumulates \"Magic Trick,\" allowing subsequent Skills to deal Additional DMG of a random Type."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Truth Deciphered Talent (Change) For every 2 time(s) Anaxa uses his Skill, permanently gains 1 stack of \"Magic Trick.\" For every 5 stack(s), after Anaxa uses his Skill to attack, deals 1 instance of random Type Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. equal to 70%/87%/126%/196% of Anaxa's ATK to 1 random enemy target hit by this attack.While Anaxa is on the field, this unit's CRIT DMG increases by 60%/100%/140%/180%, and DMG dealt by the ally squad increases by 30%/40%/50%/60%.Anaxa has a base \"Combo Rate\" of 5%/10%/15%/20%. "
+  },
+  {
+    "h": "Cerydra (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "Off Field"
+      ],
+      "Role": [
+        "Support"
+      ],
+      "Bond": [
+        "; Little Giant; ; Combo"
+      ],
+      "Base DMG Amplification": [
+        "50%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Charge": [
+        "8"
+      ],
+      "Name": [
+        "The King's Word Is Law"
+      ],
+      "Type": [
+        "Skill, Talent"
+      ],
+      "Description": [
+        "Copies a character's Skill and uses it an extra time, causing them to deal Additional DMG after attacking. Copies the original character's Basic ATK within the \"Combo\" Bond."
+      ]
+    },
+    "equip": "",
+    "abilities": " Ability Type Effect Pawn's Promotion Skill (Change) Use during action. Cerydra acts at 160%/200%/240%/280% SPD.Grants \"Military Merit\" to one designated ally character and grants Cerydra 1 Charge. Charge is capped at 8 point(s). If the target already has \"Military Merit,\" additionally grants Cerydra 2 Charge. When Charge reaches 6, automatically upgrades the character's \"Military Merit\" to \"Peerage\" and dispels their Crowd Control debuffCrowd Control debuffFreeze, Entanglement, Imprisonment, Dominance, Outrage, Strong Reverberation, Alien Dream, Snarelock, Terrified, Action Lock, Happiness Puppet, Grudge Ablaze, Paralysis.. The character with \"Peerage\" is considered to have \"Military Merit\" simultaneously. The CRIT DMG of the Skill DMG dealt by the character with \"Peerage\" increases by 30%/40%/50%/60% and the All-Type RES PENRES PENWhen dealing DMG, ignore a part of the enemy target's resistance to the corresponding damage type. of the Skill DMG increases by 8.0%/12.0%/16.0%/20.0%, and Coup de MainCoup de MainCopy and immediately use the ability about to be used, then use the original ability.Coup de Main won't trigger Coup de Main again. is triggered when using Skill on enemy targets. After Coup de MainCoup de MainCopy and immediately use the ability about to be used, then use the original ability.Coup de Main won't trigger Coup de Main again. ends, consumes 6 Charge to revert \"Peerage\" to \"Military Merit.\" Ave Imperator Talent (Change) ATK of the character with \"Military Merit\" increases by an amount equal to 20.0%/24.0%/28.0%/32.0% of Cerydra's ATK and their CRIT DMG increases by (15%/20%/25%/30% + 15%/20%/25%/30% × Height). When they use Basic ATK or Skill, Cerydra gains 1 Charge. Cerydra cannot gain Charge during Coup de MainCoup de MainCopy and immediately use the ability about to be used, then use the original ability.Coup de Main won't trigger Coup de Main again.. After the character with \"Military Merit\" uses an attack, Cerydra additionally deals 1 instance of Wind Additional DMGAdditional DMGCauses the target being hit to take extra DMG, which is not considered an attack. equal to 80%/100%/144%/224% of her ATK. \"Military Merit\" only takes effect on the most recently applied target. When the target changes, Cerydra's Charge is reset to 0. Cerydra's CRIT Rate increases by 100% and CRIT DMG increases by 300%/360%/420%/480%. Iron and Blood Conquest Talent (New) When a character originally in the \"Combo\" Bond uses a Basic ATK on an enemy target, they"
+  },
+  {
+    "h": "Sparxie (Voyage Into the Canvas)",
+    "f": {
+      "Period": [
+        "Voyage Into the Canvas"
+      ],
+      "Cost": [
+        "1"
+      ],
+      "Field": [
+        "On/Off Field"
+      ],
+      "Role": [
+        "DPS"
+      ],
+      "Participant ID": [
+        "144"
+      ],
+      "Bond": [
+        "; Phantasmoon Games; ; Girls Band; ; Elation"
+      ],
+      "Base DMG Amplification": [
+        "0%"
+      ],
+      "Eidolon DMG Amplification": [
+        "0%"
+      ],
+      "Energy": [
+        "160"
+      ],
+      "Name": [
+        "Celebrity Effect",
+        "Celebrity Effect"
+      ],
+      "Type": [
+        "Talent",
+        "Talent, Innate Trace, Skill, Basic ATK, Elation Skill"
+      ],
+      "Description": [
+        "When using Basic ATK, gains the \"Aha\" stat bonus, and additionally gains Punchline based on this unit's star rating.",
+        "When taking action, uses Enhanced Basic ATK and gains extra Punchline based on this unit's star rating. Basic ATK gains the \"Aha\" stat bonus and gains Skill Points after using Basic ATK."
+      ]
+    },
+    "equip": "Sign in to edit  Sign in to edit Antimatter Legion",
+    "abilities": "On Field[] Ability Type Effect Fool's Jest Talent (New) While Sparxie uses her Elation Skill, she can gain 100% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.'s On/Off-Field Strength Increase, DMG Amplification, Lucky Strike Rate, Lucky Strike DMG, Break Efficiency, and Break Effect.While Sparxie uses her Basic ATK, she can gain 60%/70%/80%/100% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.'s On/Off-Field Strength Increase, DMG Amplification, Lucky Strike Rate, Lucky Strike DMG, Break Efficiency, and Break Effect.When Sparxie uses Basic ATK, gains 2/4/8/12 PunchlinePunchlinePunchline is shared by the whole team. When dealing Elation DMG, the more Punchline taken into account, the higher the Elation DMG.. Off Field[] Ability Type Effect Fool's Jest Talent (New) While Sparxie uses her Elation Skill, she can gain 100% of AhaAhaWhen taking action, triggers an Aha Instant and causes units capable of using Elation Skills to each use their Elation Skill 1 time. If there are no units capable of using Elation Skills when Aha takes action, Aha will use \"Let There Be Laughter.\"The Aha Instant lasts until the final Elation Skill finishes this time.When the Aha Instant ends, participating characters gain the \"Certified Banger\" state for the Punchline points taken into account this time, lasting for 2 turns. After Aha takes action, all Punchlines will be consumed.'s On/Off-Field Strength Increase, DMG Amplification, Lucky Strike Rate, Lucky Strike DMG, Break Efficiency, and Break Effect.Whi"
+  }
+]

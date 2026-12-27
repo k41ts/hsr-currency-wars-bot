@@ -1,0 +1,23 @@
+# Claude files
+.claude/
+claude/
+CLAUDE.md
+CLAUDE.local.md
+graphify-out/
+# local data: screenshots show the account UID
+shots/
+captures/
+guide/
+fixtures/
+.playwright-mcp/
+libs/
+old2/
+__pycache__/
+*.log
+commands.jsonl
+recs/
+recs_debug.png
+wiki_chars.html
+faces_before.npz
+faces_live.npz
+.env
